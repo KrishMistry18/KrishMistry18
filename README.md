@@ -161,15 +161,15 @@ Contributed to web development activities supporting digital platforms and socia
 
 ---
 
-### 4. [Mediator](https://github.com/KrishMistry18/Mediator) — *Multi-Agent Adversarial Code Review & Debate System*
-**Repository:** [KrishMistry18/Mediator](https://github.com/KrishMistry18/Mediator) &middot; **Deployment:** Local CLI &amp; FastAPI Web IDE *(no public hosted demo)*
+### 4. [MediShelfAI](https://github.com/KrishMistry18/MediShelfAI) — *Educational Medicine Identification & Storage-Risk Prototype*
+**Repository:** [KrishMistry18/MediShelfAI](https://github.com/KrishMistry18/MediShelfAI) &middot; **Deployment:** Docker Compose &amp; Render Blueprint config *(educational, non-clinical prototype; no public hosted demo)*
 
-- **Problem:** Single-pass LLM code reviews frequently miss subtle security, logic, or specification gaps when one prompt acts as both reviewer and judge.
+- **Problem:** Identifying medicine packaging and evaluating ambient storage-excursion risk require grounding visual recognition in authentic pharmaceutical reference data rather than relying on unverified image classification alone.
 - **Technical Contributions:**
-  - Designed an adversarial multi-agent review pipeline splitting critique across three parallel lenses: **SecurityLens** (vulnerabilities and CWE classification), **SpecLens** (task requirement alignment), and **LogicLens** (edge cases, race conditions, and complexity).
-  - Paired the adversary panel with an **Author** agent that revises code and justifies trade-offs, orchestrated by a **Mediator** agent running a convergence-aware debate loop (exiting when `open_issues == 0` or agreement reaches `>= 0.9`).
-  - Added configurable TOML personas, `git diff` review mode, structured JSON verdicts, and a FastAPI Web IDE with turn-by-turn `/replay/<log_id>` inspection against OpenAI-compatible local or cloud LLM endpoints.
-- **Stack:** `Python` &middot; `FastAPI` &middot; `Uvicorn` &middot; `HTTPX` &middot; `Configurable LLM Integrations` &middot; `TOML`
+  - Built a 27,326-record medicine knowledge base sourced from NLM RxNav and FDA DailyMed monographs with SQLite FTS5 full-text search, an inverted active-ingredient index, and explicit `INSUFFICIENT_DATA` boundaries rather than guessed storage limits.
+  - Engineered a multimodal FastAPI inference service combining MobileNetV3-Small packaging classification (PyTorch), EasyOCR text extraction with OpenCV CLAHE preprocessing, an evidence-fusion engine (`CONFIRMED` / `PARTIAL` / `DIVERGENT` / `UNCONFIRMED`), and a bifurcated deterministic-plus-`GradientBoostingClassifier` storage-risk pipeline (trained on synthetic Arrhenius kinetics scenarios; not clinically validated).
+  - Implemented a React 19, TypeScript, and TanStack Start/Router/Query frontend backed by an artifact-backed `/api/models` endpoint and a repository-documented 92-test `pytest` backend suite (`tests/backend`).
+- **Stack:** `React 19` &middot; `TypeScript` &middot; `TanStack Start` &middot; `TanStack Router` &middot; `TanStack Query` &middot; `Tailwind CSS` &middot; `FastAPI` &middot; `PyTorch` &middot; `MobileNetV3` &middot; `EasyOCR` &middot; `OpenCV` &middot; `Scikit-learn` &middot; `SQLite` &middot; `Docker`
 
 ---
 
@@ -205,7 +205,6 @@ Additional public repositories organized by primary engineering domain:
 
 | Project | Description | Stack |
 |---|---|---|
-| **[MediShelfAI](https://github.com/KrishMistry18/MediShelfAI)** | Educational medicine packaging identification and storage-risk prototype combining a 27,326-record RxNorm/DailyMed SQLite FTS5 catalogue with MobileNetV3-Small, EasyOCR, and GradientBoosting. | `React 19` &middot; `TypeScript` &middot; `TanStack Start` &middot; `FastAPI` &middot; `PyTorch` &middot; `EasyOCR` &middot; `scikit-learn` &middot; `SQLite` |
 | **[AyurWell](https://github.com/KrishMistry18/AyurWell)** | Full-stack Ayurvedic wellness platform with dosha assessments, meal planning, wellness analytics, PDF exports, and a Claude-assisted coach with built-in fallback. | `React 18` &middot; `TypeScript` &middot; `Tailwind CSS` &middot; `Django REST Framework` &middot; `Python` &middot; `Claude API` |
 | **[ATMOS](https://github.com/KrishMistry18/ATMOS)** | Frontend-first prototype monitoring and rule-based anomaly-detection console for simulated Automatic Weather Station temperature, pressure, and humidity telemetry. | `React 19` &middot; `TypeScript` &middot; `TanStack Start` &middot; `TanStack Router` &middot; `Tailwind CSS` &middot; `Recharts` |
 | **[HeartDiseasePredictor](https://github.com/KrishMistry18/HeartDiseasePredictor)** | Demonstrative Streamlit web application evaluating stroke and heart disease risk factors via a trained K-Nearest Neighbors model. | `Python` &middot; `Streamlit` &middot; `scikit-learn` &middot; `Pandas` &middot; `Joblib` |
