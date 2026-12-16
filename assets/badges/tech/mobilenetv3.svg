@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="28" viewBox="0 0 116 28" role="img" aria-label="MobileNetV3">
+  <title>MobileNetV3</title>
+  <rect width="116" height="28" rx="4" fill="#007A99"/>
+  <g transform="translate(4, 2) scale(0.5)" fill="#FFFFFF"><rect x="16" y="10" width="16" height="28" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <circle cx="24" cy="21" r="4" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+      <line x1="21" y1="33" x2="27" y2="33" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></g>
+  <text x="69.0" y="18" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">MobileNetV3</text>
+</svg>

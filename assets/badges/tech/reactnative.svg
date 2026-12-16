@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="123" height="28" viewBox="0 0 123 28" role="img" aria-label="React Native">
+  <title>React Native</title>
+  <rect width="123" height="28" rx="4" fill="#0E6B8A"/>
+  <g transform="translate(4, 2) scale(0.5)" fill="#FFFFFF"><ellipse cx="24" cy="24" rx="12" ry="4.8" transform="rotate(30 24 24)" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+      <ellipse cx="24" cy="24" rx="12" ry="4.8" transform="rotate(-30 24 24)" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+      <circle cx="24" cy="24" r="2.6" fill="#FFFFFF"/></g>
+  <text x="72.5" y="18" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">React Native</text>
+</svg>

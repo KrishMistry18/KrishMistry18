@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="MobileNetV3">
+  <title>MobileNetV3</title>
+  <rect x="1" y="1" width="46" height="46" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  
+      <rect x="16" y="10" width="16" height="28" rx="3" fill="none" stroke="#2DD4BF" stroke-width="2"/>
+      <circle cx="24" cy="21" r="4" fill="none" stroke="#2DD4BF" stroke-width="1.8"/>
+      <line x1="21" y1="33" x2="27" y2="33" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+    
+</svg>

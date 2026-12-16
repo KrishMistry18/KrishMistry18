@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="28" viewBox="0 0 143 28" role="img" aria-label="TensorFlow Lite">
+  <title>TensorFlow Lite</title>
+  <rect width="143" height="28" rx="4" fill="#D96500"/>
+  <g transform="translate(4, 2) scale(0.5)" fill="#0D1117"><polygon points="24,11 35,17.5 35,30.5 24,37 13,30.5 13,17.5" fill="none" stroke="#0D1117" stroke-width="2"/>
+      <path d="M24 17v14M18 20h12" stroke="#0D1117" stroke-width="2" stroke-linecap="round"/></g>
+  <text x="82.5" y="18" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0D1117">TensorFlow Lite</text>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 76" width="760" height="76" role="img" aria-label="Krish Mistry Engineering Portfolio Footer">
+  <rect x="1" y="1" width="758" height="74" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="1" y="72" width="260" height="3" rx="1.5" fill="#007A99"/>
+  <rect x="261" y="72" width="250" height="3" rx="1.5" fill="#0969DA"/>
+  <rect x="511" y="72" width="248" height="3" rx="1.5" fill="#7C3AED"/>
+  <circle cx="28" cy="38" r="5" fill="#1A7F37"/>
+  <text x="44" y="34" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">KRISH MISTRY  —  OPEN TO SWE &amp; AI/ML OPPORTUNITIES</text>
+  <text x="44" y="54" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#59636E">B.E. IT (2027)  ·  ST. FRANCIS INSTITUTE OF TECHNOLOGY, MUMBAI</text>
+  <text x="738" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" fill="#007A99">#KRISHMISTRY18</text>
+</svg>

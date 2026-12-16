@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="28" viewBox="0 0 62 28" role="img" aria-label="SQL">
+  <title>SQL</title>
+  <rect width="62" height="28" rx="4" fill="#336791"/>
+  <g transform="translate(4, 2) scale(0.5)" fill="#FFFFFF"><ellipse cx="24" cy="15" rx="10" ry="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M14 15v16c0 2.2 4.5 4 10 4s10-1.8 10-4V15" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M14 23c0 2.2 4.5 4 10 4s10-1.8 10-4" fill="none" stroke="#FFFFFF" stroke-width="2"/></g>
+  <text x="42.0" y="18" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">SQL</text>
+</svg>
