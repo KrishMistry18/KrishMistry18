@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 68" width="540" height="68" role="img" aria-label="FlyRank verified internship highlights: 36 assignments, 183+ learning hours, 6 verified Anthropic Academy courses">
+  <title>FlyRank Verified Highlights</title>
+  <rect x="0.75" y="0.75" width="538.5" height="66.5" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="14" y="0.75" width="144" height="2.5" rx="1.25" fill="#007A99"/>
+  <rect x="198" y="0.75" width="144" height="2.5" rx="1.25" fill="#7C3AED"/>
+  <rect x="382" y="0.75" width="144" height="2.5" rx="1.25" fill="#0F766E"/>
+  <line x1="172" y1="12" x2="172" y2="56" stroke="#D0D7DE" stroke-width="1"/>
+  <line x1="358" y1="12" x2="358" y2="56" stroke="#D0D7DE" stroke-width="1"/>
+
+  <text x="86" y="34" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1F2328">36</text>
+  <text x="86" y="53" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" fill="#007A99">ASSIGNMENTS</text>
+
+  <text x="265" y="34" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1F2328">183+</text>
+  <text x="265" y="53" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" fill="#7C3AED">PROJECT HOURS</text>
+
+  <text x="449" y="34" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1F2328">6</text>
+  <text x="449" y="53" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0F766E">ANTHROPIC COURSES</text>
+</svg>

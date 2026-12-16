@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 190" width="560" height="190" role="img" aria-label="AI Infrastructure &amp; Intelligent Systems: Investigating inference orchestration, GPU-aware scheduling, efficiency, and responsible AI design.">
+  <title>AI Infrastructure &amp; Intelligent Systems</title>
+  <rect x="1" y="1" width="558" height="188" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="20" y="1" width="120" height="3" rx="1.5" fill="#A78BFA"/>
+  <rect x="18" y="18" width="32" height="32" rx="8" fill="#0D1117" stroke="#A78BFA" stroke-width="1.5"/><rect x="25" y="25" width="18" height="6" rx="1.5" fill="none" stroke="#A78BFA" stroke-width="1.4"/><rect x="25" y="36" width="18" height="6" rx="1.5" fill="none" stroke="#A78BFA" stroke-width="1.4"/><circle cx="29" cy="28" r="1.2" fill="#A78BFA"/><circle cx="29" cy="39" r="1.2" fill="#A78BFA"/>
+  <text x="64" y="30" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="0.8">B // SYSTEMS &amp; GOVERNANCE</text>
+  <text x="64" y="54" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F0F6FC">AI Infrastructure &amp; Intelligent Systems</text>
+  <text x="24" y="96" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#8B949E">Investigating inference orchestration, GPU-aware</text>
+  <text x="24" y="118" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#8B949E">scheduling, efficiency, and responsible AI design.</text>
+  
+    <rect x="24" y="142" width="130" height="26" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <text x="89.0" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#A78BFA">Orchestration</text>
+    <rect x="164" y="142" width="106" height="26" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <text x="217.0" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#A78BFA">Scheduling</text>
+    <rect x="280" y="142" width="138" height="26" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <text x="349.0" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#A78BFA">Responsible AI</text>
+</svg>

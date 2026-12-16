@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Recharts">
+  <title>Recharts</title>
+  <rect x="1" y="1" width="46" height="46" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  
+      <path d="M13 34V14M13 34h22" stroke="#8B949E" stroke-width="1.8" stroke-linecap="round"/>
+      <rect x="17" y="24" width="4" height="8" rx="1" fill="#58A6FF"/>
+      <rect x="23" y="18" width="4" height="14" rx="1" fill="#00D4FF"/>
+      <rect x="29" y="21" width="4" height="11" rx="1" fill="#2DD4BF"/>
+    
+</svg>

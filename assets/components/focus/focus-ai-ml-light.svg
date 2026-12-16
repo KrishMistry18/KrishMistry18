@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 190" width="560" height="190" role="img" aria-label="Artificial Intelligence &amp; Machine Learning: Exploring vision pipelines, on-device inference, multimodal fusion, and agentic AI workflows.">
+  <title>Artificial Intelligence &amp; Machine Learning</title>
+  <rect x="1" y="1" width="558" height="188" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="20" y="1" width="120" height="3" rx="1.5" fill="#007A99"/>
+  <circle cx="34" cy="34" r="16" fill="#FFFFFF" stroke="#007A99" stroke-width="1.5"/><circle cx="34" cy="34" r="4" fill="#007A99"/><circle cx="26" cy="27" r="2.2" fill="#007A99"/><circle cx="42" cy="27" r="2.2" fill="#007A99"/><circle cx="26" cy="41" r="2.2" fill="#007A99"/><circle cx="42" cy="41" r="2.2" fill="#007A99"/><path d="M27.5 28.5L32 32M40.5 28.5L36 32M27.5 39.5L32 36M40.5 39.5L36 36" stroke="#007A99" stroke-width="1.3"/>
+  <text x="64" y="30" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" fill="#007A99" letter-spacing="0.8">A // APPLIED AI &amp; ML</text>
+  <text x="64" y="54" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1F2328">Artificial Intelligence &amp; Machine Learning</text>
+  <text x="24" y="96" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#59636E">Exploring vision pipelines, on-device inference,</text>
+  <text x="24" y="118" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#59636E">multimodal fusion, and agentic AI workflows.</text>
+  
+    <rect x="24" y="142" width="146" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="97.0" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#007A99">Computer Vision</text>
+    <rect x="180" y="142" width="122" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="241.0" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#007A99">On-Device ML</text>
+    <rect x="312" y="142" width="106" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="365.0" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#007A99">Agentic AI</text>
+</svg>

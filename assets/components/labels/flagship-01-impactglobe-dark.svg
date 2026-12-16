@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 46" width="1200" height="46" role="img" aria-label="Flagship 01 ImpactGlobe Telemetry Header">
+  <path d="M12,1 H1188 A11,11 0 0 1 1199,12 V45 H1 V12 A11,11 0 0 1 12,1 Z" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="16" y="1" width="180" height="3" rx="1.5" fill="#00D4FF"/>
+  <circle cx="24" cy="24" r="5" fill="#3FB950"/>
+  <text x="38" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" fill="#F0F6FC">FLAGSHIP // 01  ·  IMPACTGLOBE</text>
+  <text x="1180" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600" fill="#00D4FF">NEXT.JS · THREE.JS · GEMINI · FIREBASE</text>
+</svg>
