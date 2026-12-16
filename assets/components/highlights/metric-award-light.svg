@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 112" width="280" height="112" role="img" aria-label="2nd Colloquium '25 Prize — IT for Good Governance Track">
-  <title>2nd Colloquium '25 Prize</title>
-  <rect x="1" y="1" width="278" height="110" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
-  <rect x="16" y="1" width="72" height="3" rx="1.5" fill="#B45309"/>
-  <text x="18" y="50" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#1F2328">2nd</text>
-  <text x="18" y="75" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309">Colloquium '25 Prize</text>
-  <text x="18" y="95" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#59636E">IT for Good Governance Track</text>
-  <rect x="218" y="20" width="38" height="38" rx="9" fill="#FFFFFF" stroke="#B45309" stroke-width="1.3"/><path d="M231 30h12v6a6 6 0 0 1-12 0v-6zM237 42v5M233 47h8" fill="none" stroke="#B45309" stroke-width="1.8" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 88" width="198" height="88" role="img" aria-label="2nd Colloquium &#x27;25 — IT for Good Governance Track">
+  <title>2nd Colloquium &#x27;25</title>
+  <rect x="0.75" y="0.75" width="196.5" height="86.5" rx="11" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="14" y="0.75" width="54" height="2.75" rx="1.35" fill="#9A6700"/>
+  <rect x="154" y="13" width="30" height="30" rx="8" fill="#FFFFFF" stroke="#9A6700" stroke-width="1.2"/>
+  <g transform="translate(154, 15)"><path d="M9.5 6.5h11v4.5a5.5 5.5 0 0 1-11 0zM9.5 8H7.2a1.8 1.8 0 0 0 0 3.6h2.3M20.5 8h2.3a1.8 1.8 0 0 1 0 3.6h-2.3M15 16.5v3.5M11.5 20h7" fill="none" stroke="#9A6700" stroke-width="1.7" stroke-linecap="round"/></g>
+  <text x="14" y="38" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#1F2328">2nd</text>
+  <text x="14" y="57" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#9A6700">Colloquium &#x27;25</text>
+  <text x="14" y="74" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.3" fill="#59636E">IT for Good Governance Track</text>
 </svg>

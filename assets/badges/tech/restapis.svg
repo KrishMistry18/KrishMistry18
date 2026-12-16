@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="28" viewBox="0 0 103 28" role="img" aria-label="REST APIs">
+  <title>REST APIs</title>
+  <rect width="103" height="28" rx="4" fill="#007A99"/>
+  <g transform="translate(4, 2) scale(0.5)" fill="#FFFFFF"><path d="M18 17l-5 7 5 7M30 17l5 7-5 7M26 15l-4 18" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="62.5" y="18" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">REST APIs</text>
+</svg>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="28" viewBox="0 0 96 28" role="img" aria-label="Groq API">
+  <title>Groq API</title>
+  <rect width="96" height="28" rx="4" fill="#C4451F"/>
+  <g transform="translate(4, 2) scale(0.5)" fill="#FFFFFF"><polygon points="24,11 35,17 35,31 24,37 13,31 13,17" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M25 18l-5 7h5l-2 6 6-7h-5l1-6z" fill="#FFFFFF"/></g>
+  <text x="59.0" y="18" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Groq API</text>
+</svg>

@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 112" width="280" height="112" role="img" aria-label="50+ Volunteers Led — Head of NSS Unit · SFIT">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 88" width="198" height="88" role="img" aria-label="50+ Volunteers Led — Head of NSS Unit · SFIT">
   <title>50+ Volunteers Led</title>
-  <rect x="1" y="1" width="278" height="110" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
-  <rect x="16" y="1" width="72" height="3" rx="1.5" fill="#0F766E"/>
-  <text x="18" y="50" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#1F2328">50+</text>
-  <text x="18" y="75" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Volunteers Led</text>
-  <text x="18" y="95" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#59636E">Head of NSS Unit · SFIT</text>
-  <rect x="218" y="20" width="38" height="38" rx="9" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/><circle cx="237" cy="34" r="4" fill="none" stroke="#0F766E" stroke-width="1.8"/><path d="M228 48c0-4 4-6 9-6s9 2 9 6" fill="none" stroke="#0F766E" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="0.75" y="0.75" width="196.5" height="86.5" rx="11" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="14" y="0.75" width="54" height="2.75" rx="1.35" fill="#0F766E"/>
+  <rect x="154" y="13" width="30" height="30" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.2"/>
+  <g transform="translate(154, 15)"><circle cx="15" cy="9.5" r="3.2" fill="none" stroke="#0F766E" stroke-width="1.8"/><path d="M8.5 20.5c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5" fill="none" stroke="#0F766E" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="14" y="38" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#1F2328">50+</text>
+  <text x="14" y="57" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">Volunteers Led</text>
+  <text x="14" y="74" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.3" fill="#59636E">Head of NSS Unit · SFIT</text>
 </svg>

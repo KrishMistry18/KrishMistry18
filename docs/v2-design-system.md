@@ -42,9 +42,10 @@
 - **Engineering Labels & Telemetry:** System monospace (`ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace`).
 - **40–50% Visible Text Reduction:**
   - Eliminate identity duplication beneath the hero (keep one concise `alt` + screen-reader-accessible summary, without repeating full bio lines).
-  - Target **30–60 visible words** per featured project card; place architectural deep dives inside `<details><summary>` disclosures.
-  - Collapse all **15 secondary repositories** inside 4 domain-grouped `<details>` accordions.
-  - Collapse **8 grouped learning credentials** inside 3 domain `<details>` accordions.
+  - Keep **ImpactGlobe** and **HemiSphere** visible by default (30–60 visible words each); place **CrowdPulse**, **MediShelfAI**, **TransitOps**, and **HeritageGuide** inside a collapsed `<details>` flagship expansion drawer (`flagship-more-{dark,light}.svg`).
+  - Collapse all **15 secondary repositories** inside 4 domain-grouped `<details>` SVG folder accordions (`dir-01..04`).
+  - Collapse **8 grouped learning credentials** inside 3 domain `<details>` SVG folder accordions (`cred-01..03`).
+  - Optimize horizontal density for GitHub's actual `838 px` `.markdown-body` container width: 4-in-1 highlight strip (`198 px` cards), `2×2` Engineering Focus (`404 px` cards), `2×2` Leadership & Achievements cards (`404 px`), borderless Experience header strips (`exp-*.svg`), and `65` colorful local flat-square technology badges (`assets/badges/tech/*.svg`).
 
 ---
 
@@ -85,25 +86,30 @@ GitHub generates heading slugs by lowercasing, removing punctuation (`/` becomes
 ```text
 KrishMistry18/
 ├── assets/
+│   ├── badges/
+│   │   └── tech/                         # 65 colorful flat-square SVG badges (height=28, >=4.5:1 AA)
 │   ├── banners/
 │   │   ├── hero-dark.svg                 # Preserved V1
 │   │   ├── hero-light.svg                # Preserved V1
-│   │   ├── hero-v2-dark.svg              # New V2.1 animated-node dark banner
-│   │   └── hero-v2-light.svg             # New V2.1 animated-node light banner
+│   │   ├── hero-v2-dark.svg              # V2 animated neural telemetry dark banner
+│   │   ├── hero-v2-light.svg             # V2 animated neural telemetry light banner
+│   │   ├── hero-v2-static-dark.svg       # Reduced-motion static dark fallback
+│   │   ├── hero-v2-static-light.svg      # Reduced-motion static light fallback
+│   │   └── footer-v2-{dark,light}.svg    # Dual-theme portfolio footer
 │   ├── components/
-│   │   ├── highlights-{dark,light}.svg   # 4 profile metric bento tiles (optional SVG strip)
-│   │   └── focus-{a,b,c,d}-{dark,light}.svg
-│   ├── projects/
-│   │   ├── impactglobe-preview.webp      # Captured 1280x720 genuine screenshot
-│   │   ├── hemisphere-preview.webp       # Captured mobile screens composite
-│   │   ├── crowdpulse-preview.webp       # Captured authorized analysis UI
-│   │   ├── medishelf-preview.webp        # Captured non-clinical synthetic demo UI
-│   │   ├── transitops-preview.webp       # Captured dashboard UI
-│   │   └── heritageguide-preview.webp    # Captured map & itinerary UI
-│   ├── icons/
-│   │   └── ...                           # Custom monochrome/brand SVG tech icons
-│   ├── experience/                       # Authorized org marks (when available)
-│   ├── stats/                            # Optional snake SVGs (if workflow approved)
+│   │   ├── achievements/                 # 4 recognition cards x dark/light (width=404 -> 2x2)
+│   │   ├── credentials/                  # 3 designed folder headers x dark/light
+│   │   ├── directory/                    # 4 category accordion headers x dark/light
+│   │   ├── experience/                   # exp-{orelse,flyrank,inamigos} + flyrank-metrics SVGs
+│   │   ├── focus/                        # 4 domain Bento cards x dark/light (width=404 -> 2x2)
+│   │   ├── highlights/                   # 4 metric cards x dark/light (width=198 -> 4-in-1 row)
+│   │   ├── labels/                       # Flagship showcase & expansion disclosure headers
+│   │   ├── leadership/                   # 4 leadership cards x dark/light (width=404 -> 2x2)
+│   │   ├── sections/                     # 8 numbered section headers x dark/light
+│   │   └── tech/                         # V2.3 category graphics preserved
+│   ├── projects/                         # Genuine WebP covers & secondary galleries (all <350 KB)
+│   ├── icons/technologies/               # 62 square SVG tech icons
+│   ├── organizations/                    # Owner logos (orelse, flyrank, inamigos, nss) + marks
 │   ├── angularjs.svg                     # Preserved V1 legacy asset
 │   └── instagram.svg                     # Preserved V1 legacy asset
 ├── docs/
