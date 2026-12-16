@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-hidden="true">
+  <title>Connect</title>
+  <rect x="1" y="1" width="22" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+  <path d="M9.5 14.5l5-5M11 7.5l1.5-1.5a3.5 3.5 0 0 1 5 5L16 12.5M8 11.5L6.5 13a3.5 3.5 0 0 0 5 5L13 16.5" fill="none" stroke="#0969DA" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

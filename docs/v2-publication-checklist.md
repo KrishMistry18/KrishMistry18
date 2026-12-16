@@ -1,15 +1,15 @@
-# V2.9 GitHub Profile Publication Checklist
+# V2.10 GitHub Profile Publication Checklist
 
-> **Branch State:** `feat/github-profile-v2` (building cleanly atop V2.7 commit `01d86a9808df25914f8cf5c41d3974bf5ab6bc64`). `main` (`f16b84855e1cf3fe951ac044e1d0d21ec78c47fc`) and `feat/github-profile-redesign` (`71a248086b1e6fb837e8ba592824c6c13cb70047`) remain untouched. Do **not** merge to `main`, change pinned repositories, or enable workflows without explicit owner approval.
+> **Branch State:** `feat/github-profile-v2` (building cleanly atop V2.9 commit `dd1bde8ed8429e156a503ec399a455a84c6e915f` and V2.7 commit `01d86a9808df25914f8cf5c41d3974bf5ab6bc64`). `main` (`f16b84855e1cf3fe951ac044e1d0d21ec78c47fc`) and `feat/github-profile-redesign` (`71a248086b1e6fb837e8ba592824c6c13cb70047`) remain untouched. Do **not** merge to `main`, change pinned repositories, or enable workflows without explicit owner approval.
 
 ---
 
 ## 1. Pre-Publish Verification Checklist
 
 - [x] **Branch Isolation:** All V2 assets, docs, and refined `README.md` reside exclusively on `feat/github-profile-v2`.
-- [x] **Preserved Artifacts:** `.streak`, `assets/angularjs.svg`, `assets/instagram.svg`, and V1 hero/design docs preserved without deletion.
-- [x] **Content & Ownership:** Zero `Mediator` or `Symphonix` disclosures; `MediShelfAI` cleanly positioned as a non-clinical educational prototype; HemiSphere labeled as Flutter Web Preview; CrowdPulse passkey notice intact; TransitOps seeded zero-state preserved; FlyRank tracks separated (`3 Sept` ML vs `13 Sept` AI Fluency).
-- [x] **V2.8 Layout & Badges:** `4-in-1` Highlights row (`198px`), `2×2` Focus/Leadership/Achievements Bento grids (`404px`), `2` visible + `4` collapsed flagships, `4` visual Directory accordions, non-table Experience cards with owner logos, `65` local colorful WCAG AA badges, and `3` Credential folder drawers.
+- [x] **Preserved Artifacts:** `.streak`, `assets/angularjs.svg`, `assets/instagram.svg`, locked Hero/Socials/Navigation/Highlights (`4-in-1` row), About + `2×2` Engineering Focus Bento, and V1 hero/design docs preserved without deletion.
+- [x] **Content & Ownership:** Zero `Mediator` or `Symphonix` disclosures; `MediShelfAI` cleanly positioned as a non-clinical educational prototype; HemiSphere labeled as Flutter Web Preview; CrowdPulse passkey notice intact; TransitOps seeded zero-state preserved; FlyRank tracks separated (`3 Sept` ML vs `13 Sept` AI Fluency); verified GSA period (`May 2026`).
+- [x] **V2.10 Visual Polish:** Replaced `sec-01..08` bars, `dir-01..04`, `cred-01..03`, `exp-*` banners, and `flagship-more` with minimal `24×24` inline icons & clean résumé layout; side-by-side **ImpactGlobe** | **HemiSphere** default showcase + `2×2` expandable **CrowdPulse / MediShelfAI / TransitOps / HeritageGuide** drawer; restored `32` verified `for-the-badge` colorful SVG badges across the original 6 categories (excluding unverified `Angular`, `AngularJS`, `AWS`, `Jenkins`); preserved `2×2` Leadership & Achievements Bento grids.
 - [x] **Telemetry Reliability:** `streak-stats.demolab.com` (`cache_bust=1`), `github-readme-stats-rongronggg9.vercel.app` (`disable_animations=true`), `github-readme-activity-graph-ivory-chi.vercel.app`, and `komarev.com` verified HTTP 200; `ghchart.rshah.org` and `github-trophies.vercel.app` collapsed in **Additional Insights**.
 - [x] **No Active Workflows:** `.github/workflows/` absent; optional snake automation documented only in `docs/v2-snake-workflow-proposal.md`.
 - [x] **Privacy & Secrets:** Zero tokens, keys, private local file paths, EXIF metadata, or confidential internship artifacts in working tree.

@@ -65,47 +65,15 @@ Four clickable `560×190` dual-theme cards (`width="48%"` desktop / stacking cle
 
 | Component Type | Repository Assets | Usage Pattern |
 |---|---|---|
-| **Section Heading Plates** | `assets/components/sections/sec-01-about-{dark,light}.svg` … `sec-08-contact-{dark,light}.svg` | Telemetry visual bar paired with real Markdown `## Heading` for native GitHub anchor generation |
-| **Project Identification Labels** | `assets/components/labels/flagship-01-impactglobe-{dark,light}.svg` | Top console bezel strip for engineering-framed project showcase variant |
-| **Experience Organization Cards** | `assets/organizations/experience/{orelse,flyrank,inamigos}.webp` | Official owner-supplied logos (`height="44"` aspect-preserved) beside selectable organization title (`OVA × ORELSE`, `FlyRank`, `InAmigos Foundation`), dates, status, and `<details>` highlights |
-| **Leadership & Recognition Cards** | `assets/organizations/leadership/{google-gemini.svg,nss.webp,samadhan-2026.svg,cipher-monks.svg}` & `credentials/*.svg` | Authentic Gemini mark & NSS crest + neutral icons until remaining marks are supplied |
-| **Technology Category Headers** | `assets/components/tech/cat-{languages,ai-ml}-{dark,light}.svg` | Consistent grouped technology headers above `assets/icons/technologies/*.svg` icon rows |
-| **Expandable Disclosure Labels** | Standardized `<details><summary>` convention | `▸ Technical Architecture &amp; Secondary Captures` / `▸ Contribution Highlights &amp; Verified Deliverables` |
+| **Section Heading Icons** | `assets/components/icons/sec-icon-{about,projects,experience,skills,leadership,achievements,activity,connect}-{dark,light}.svg` | Minimal `24×24` dual-theme inline SVG icon paired with non-breaking space (`&nbsp;`) inside real Markdown `##` headings (preserving GitHub anchor slugs); replaces bulky V2.1–V2.9 `sec-01..08` telemetry header bars |
+| **Directory & Category Icons** | `assets/components/icons/cat-icon-{flagship,ai,code,device,book,data,db}-{dark,light}.svg` | Minimal `24×24` inline icons (`18×18` rendered) for compact project directory, credential accordion, and flagship expansion `<summary>` headers |
+| **Colorful Tech Badges** | `assets/badges/for-the-badge/*.svg` (`32` verified skills) | Original `for-the-badge` height-`28` local SVG badges organized across 6 verified categories (`Languages`, `Frontend & Mobile`, `Backend`, `Databases`, `Cloud & DevOps`, `AI & Data Science`); `>= 4.5:1` contrast verified; excludes unverified `Angular`, `AngularJS`, `AWS`, `Jenkins` |
+| **Experience Organization Cards** | `assets/organizations/experience/{orelse,flyrank,inamigos}.webp` | Clean résumé-style blocks pairing official owner-supplied logos (`height="24"`) directly above selectable organization name, verified role, exact dates, Completed status, concise summary, and `<details>` deliverables |
+| **Leadership & Recognition Cards** | `assets/organizations/leadership/{google-gemini.svg,nss.webp,samadhan-2026.svg,cipher-monks.svg}` & `credentials/*.svg` | Authentic Gemini mark & NSS crest + neutral icons on `2×2` visual Bento cards (`lead-01..04`, `ach-01..04`) paired with concise `<details>` evidence notes |
 | **Contact Footer Banner** | `assets/banners/footer-v2-{dark,light}.svg` | Full-width `760×76` mobile-legible closing engineering plate above selectable contact links |
 
 ---
 
-## 6. ImpactGlobe Cinematic Showcase Prototype (Recommended Treatment A vs B)
+## 6. Side-by-Side Flagship Showcase Layout (V2.10)
 
-### Treatment A: Clean Cinematic Screenshot-First Layout *(Recommended)*
-
-Full-width clickable `16:9` cover (`assets/projects/impactglobe/cover.webp`), concise selectable description (`~45` words), compact tech stack strip, source/demo links, and expandable secondary captures + architecture details inside `<details>`:
-
-```markdown
-### 01. ImpactGlobe — Interactive Geopolitical & Forex Intelligence Dashboard
-
-<a href="https://impact-globe.vercel.app">
-  <img src="./assets/projects/impactglobe/cover.webp" alt="ImpactGlobe 3D Earth globe with Gemini news intelligence panel and live ticker" width="100%" />
-</a>
-
-Interactive 3D Earth & 2D intelligence workspace tracking global geopolitical events, USGS seismic overlays, and forex market sentiment in real time.
-
-- **Links:** [Live Demo](https://impact-globe.vercel.app) · [Source Code](https://github.com/KrishMistry18/ImpactGlobe)
-- **Stack:** Next.js · TypeScript · Three.js · Leaflet · Firebase Firestore · Google Gemini · Tailwind CSS
-
-<details>
-<summary>Technical Architecture & Secondary Captures (Markets & Seismic Overlay)</summary>
-
-- **3D & Geospatial Engine:** Interactive Three.js spherical globe synchronized with Leaflet geospatial views and category/severity filtering.
-- **AI & Financial Context:** Google Gemini-assisted event briefs paired with forex sparklines (`EUR/USD`, `USD/CAD`, `GBP/USD`, `USD/JPY`, `AUD/USD`) and live Firestore event updates.
-
-| Forex Markets Panel | USGS Earthquakes Overlay |
-|---|---|
-| <img src="./assets/projects/impactglobe/screenshot-01.webp" alt="ImpactGlobe Markets Forex Sparklines" width="100%" /> | <img src="./assets/projects/impactglobe/screenshot-02.webp" alt="ImpactGlobe Earthquakes 3D Overlay" width="100%" /> |
-
-</details>
-```
-
-### Treatment B: Futuristic Engineering-Framed Layout
-
-Pairs `assets/components/labels/flagship-01-impactglobe-{dark,light}.svg` directly above `./assets/projects/impactglobe/cover.webp` inside a unified telemetry header frame before the selectable card body. **Recommendation:** Adopt **Treatment A** for the final profile because selectable Markdown `###` headings and crisp unframed 16:9 UI screenshots maximize mobile readability (`320px–390px`) without repeating stack labels inside an image bezel.
+Displays **ImpactGlobe** and **HemiSphere** side by side on desktop (`<table width="100%"><tr><td width="50%" valign="top">`, `width="378"` clickable `16:9` covers), with **CrowdPulse**, **MediShelfAI**, **TransitOps**, and **HeritageGuide** grouped inside a single expandable disclosure (`2×2` table rows inside `<details>`) for compact visual scanability and preserved non-clinical disclaimers / provenance labels.

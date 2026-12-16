@@ -94,12 +94,15 @@ Measured in headless Chromium using GitHub Primer's actual `.markdown-body table
 
 ---
 
-## 6. V2.8 / V2.9 Final Asset Inventory & Telemetry Provenance Summary
+## 6. V2.8–V2.10 Final Asset Inventory & Telemetry Provenance Summary
 
-- **Total Local Assets on Disk (`assets/`):** `247` files (`1,186,234 B` / `1.13 MB`) — `228` SVGs (all valid XML, zero scripts/`<foreignObject>`, `<title>` accessibility tags verified on all V2 SVGs & badges) and `19` WebPs (all `< 350 KB`, zero EXIF/XMP metadata).
-- **V2.8 New Components & Colorful Tech Badges:**
-  - `assets/badges/tech/*.svg` (`65` colorful flat-square SVG badges, `height="28"`, reusing verified paths from `assets/icons/technologies/` plus `drf.svg`, `firebaseauth.svg`, and `indexeddb.svg`, all `>= 4.5:1` WCAG AA contrast verified).
-  - Resized `838px`-tuned `highlights` (`width="198"`, 4-in-1 desktop row) and `focus` (`width="404"`, `2×2` desktop grid), plus `labels/flagship-more-{dark,light}.svg`, `directory/dir-0{1..4}-*-{dark,light}.svg`, `experience/exp-{orelse,flyrank,inamigos}-{dark,light}.svg`, `leadership/lead-0{1..4}-*-{dark,light}.svg`, `achievements/ach-0{1..4}-*-{dark,light}.svg`, and `credentials/cred-0{1..3}-*-{dark,light}.svg`.
-- **README Local Reference Coverage:** `191` referenced local asset paths, `0` missing files.
+- **Total Local Assets on Disk (`assets/`):** `309` files (`1,247,503 B` / `1.19 MB`) — `290` SVGs (all valid XML, zero scripts/`<foreignObject>`, `<title>` accessibility tags verified on all V2 SVGs & badges) and `19` WebPs (all `< 350 KB`, zero EXIF/XMP metadata).
+- **V2.10 Minimal Icons & Original-Style Badges:**
+  - `assets/components/icons/` (`30` files, `14,000 B`): `16` section icons (`sec-icon-{about,projects,experience,skills,leadership,achievements,activity,connect}-{dark,light}.svg`) and `14` compact category/disclosure icons (`cat-icon-{flagship,ai,code,device,book,data,db}-{dark,light}.svg`).
+  - `assets/badges/for-the-badge/` (`32` files, `47,269 B`): `height="28"` local SVG badges matching the verified V1 skill set across `Languages`, `Frontend & Mobile`, `Backend`, `Databases`, `Cloud & DevOps`, and `AI & Data Science` (`>= 4.5:1` WCAG AA contrast verified; unverified `Angular`, `AngularJS`, `AWS`, `Jenkins` excluded).
+- **Preserved V2.8 Components & Badges:**
+  - `assets/badges/tech/*.svg` (`65` flat-square badges retained on disk alongside `sec-01..08`, `dir-01..04`, `cred-01..03`, `exp-*`, and `flagship-more` V2.8 graphics).
+  - Active `highlights` (`width="198"`, 4-in-1 desktop row), `focus` (`width="404"`, `2×2` desktop grid), `leadership` (`lead-01..04`), `achievements` (`ach-01..04`), and `flyrank-metrics-{dark,light}.svg`.
+- **README Local Reference Coverage:** `156` referenced local asset paths, `0` missing files.
 - **Preserved Legacy & Control Files:** `.streak`, `assets/angularjs.svg`, and `assets/instagram.svg` remain untouched on disk; `.github/workflows/` does not exist.
 - **External Telemetry Providers (Verified HTTP 200 SVG):** `streak-stats.demolab.com` (`cache_bust=1`, `disable_animations=true`), `github-readme-stats-rongronggg9.vercel.app` (`/api` and `/api/top-langs/` with `disable_animations=true` to prevent stagger/loading-ring capture delays), `github-readme-activity-graph-ivory-chi.vercel.app/graph`, `ghchart.rshah.org` & `github-trophies.vercel.app` (both collapsed inside **Additional Insights & Extended Telemetry** with limitation notes), and `komarev.com/ghpvc`.

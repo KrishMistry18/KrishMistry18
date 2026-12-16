@@ -87,7 +87,8 @@ GitHub generates heading slugs by lowercasing, removing punctuation (`/` becomes
 KrishMistry18/
 ├── assets/
 │   ├── badges/
-│   │   └── tech/                         # 65 colorful flat-square SVG badges (height=28, >=4.5:1 AA)
+│   │   ├── for-the-badge/                # 32 verified V2.10 for-the-badge SVG badges (height=28, >=4.5:1 AA)
+│   │   └── tech/                         # 65 V2.8 flat-square SVG badges (preserved on disk)
 │   ├── banners/
 │   │   ├── hero-dark.svg                 # Preserved V1
 │   │   ├── hero-light.svg                # Preserved V1
@@ -98,15 +99,17 @@ KrishMistry18/
 │   │   └── footer-v2-{dark,light}.svg    # Dual-theme portfolio footer
 │   ├── components/
 │   │   ├── achievements/                 # 4 recognition cards x dark/light (width=404 -> 2x2)
-│   │   ├── credentials/                  # 3 designed folder headers x dark/light
-│   │   ├── directory/                    # 4 category accordion headers x dark/light
+│   │   ├── credentials/                  # V2.8 folder headers (preserved)
+│   │   ├── directory/                    # V2.8 category headers (preserved)
 │   │   ├── experience/                   # exp-{orelse,flyrank,inamigos} + flyrank-metrics SVGs
 │   │   ├── focus/                        # 4 domain Bento cards x dark/light (width=404 -> 2x2)
 │   │   ├── highlights/                   # 4 metric cards x dark/light (width=198 -> 4-in-1 row)
-│   │   ├── labels/                       # Flagship showcase & expansion disclosure headers
+│   │   ├── icons/                        # V2.10 minimal sec-icon-* (16) & cat-icon-* (14) 24x24 icons
+│   │   ├── labels/                       # V2.3/V2.8 flagship headers (preserved)
 │   │   ├── leadership/                   # 4 leadership cards x dark/light (width=404 -> 2x2)
-│   │   ├── sections/                     # 8 numbered section headers x dark/light
-│   │   └── tech/                         # V2.3 category graphics preserved
+│   │   ├── sections/                     # V2.3–V2.9 telemetry heading bars (preserved on disk)
+│   │   └── tech/                         # V2.3 category graphics (preserved)
+│   ├── projects/                         # Genuine WebP covers & secondary galleries (all <350 KB)
 │   ├── projects/                         # Genuine WebP covers & secondary galleries (all <350 KB)
 │   ├── icons/technologies/               # 62 square SVG tech icons
 │   ├── organizations/                    # Owner logos (orelse, flyrank, inamigos, nss) + marks

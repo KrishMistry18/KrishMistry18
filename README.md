@@ -52,13 +52,7 @@
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/sections/sec-01-about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/sections/sec-01-about-light.svg" />
-  <img src="./assets/components/sections/sec-01-about-dark.svg" alt="01 Profile Telemetry" width="100%" />
-</picture>
-
-## About
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-about-light.svg" /><img src="./assets/components/icons/sec-icon-about-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;About
 
 I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Information Technology** at **St. Francis Institute of Technology, Mumbai** (`2023–2027`). My engineering work spans applied machine learning, computer vision, multi-agent systems, full-stack web platforms, and mobile apps—alongside active exploration in AI infrastructure, inference orchestration, and responsible AI. Outside software development, I have contributed to campus initiatives and community service through the **National Service Scheme** and the **Google Student Ambassador** program.
 
@@ -72,216 +66,162 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 </p>
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/sections/sec-02-projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/sections/sec-02-projects-light.svg" />
-  <img src="./assets/components/sections/sec-02-projects-dark.svg" alt="02 Flagship Engineering" width="100%" />
-</picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-projects-light.svg" /><img src="./assets/components/icons/sec-icon-projects-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;Featured Projects
 
-## Featured Projects
-
-`01 // GEOSPATIAL & FINANCIAL INTELLIGENCE`
-### ImpactGlobe
-
-<a href="https://impact-globe.vercel.app">
-  <img src="./assets/projects/impactglobe/cover.webp" alt="ImpactGlobe interactive 3D Earth globe with Gemini news intelligence panel and live ticker" width="100%" />
-</a>
-
-Interactive 3D globe and 2D intelligence workspace tracking global geopolitical developments, financial market sentiment, and live environmental disruptions across a synchronized geospatial canvas.
-
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://impact-globe.vercel.app"><img src="./assets/projects/impactglobe/cover.webp" alt="ImpactGlobe interactive 3D Earth globe with Gemini news intelligence panel and live ticker" width="378" /></a>
+<h3>ImpactGlobe</h3>
+<p>Interactive 3D globe and 2D intelligence workspace tracking geopolitical developments, financial market sentiment, and environmental overlays in real time.</p>
 <p>
-  <a href="https://nextjs.org/docs"><img src="./assets/icons/technologies/nextjs.svg" alt="Next.js" width="28" /></a>
-  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/icons/technologies/typescript.svg" alt="TypeScript" width="28" /></a>
-  <a href="https://threejs.org/docs/"><img src="./assets/icons/technologies/threejs.svg" alt="Three.js" width="28" /></a>
-  <a href="https://leafletjs.com/"><img src="./assets/icons/technologies/leaflet.svg" alt="Leaflet" width="28" /></a>
-  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Firestore" width="28" /></a>
-  <a href="https://ai.google.dev/"><img src="./assets/icons/technologies/gemini.svg" alt="Google Gemini" width="28" /></a>
+  <a href="https://nextjs.org/docs"><img src="./assets/icons/technologies/nextjs.svg" alt="Next.js" width="24" /></a>
+  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/icons/technologies/typescript.svg" alt="TypeScript" width="24" /></a>
+  <a href="https://threejs.org/docs/"><img src="./assets/icons/technologies/threejs.svg" alt="Three.js" width="24" /></a>
+  <a href="https://leafletjs.com/"><img src="./assets/icons/technologies/leaflet.svg" alt="Leaflet" width="24" /></a>
+  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Firestore" width="24" /></a>
+  <a href="https://ai.google.dev/"><img src="./assets/icons/technologies/gemini.svg" alt="Google Gemini" width="24" /></a>
 </p>
-
-**Links:** [Live Demo](https://impact-globe.vercel.app) &middot; [Source Code](https://github.com/KrishMistry18/ImpactGlobe)
-
+<p><strong>Links:</strong> <a href="https://impact-globe.vercel.app">Live Demo</a> &middot; <a href="https://github.com/KrishMistry18/ImpactGlobe">Source Code</a></p>
 <details>
-<summary>Technical Highlights &amp; Secondary Gallery (Markets &amp; Seismic Overlay)</summary>
-
-- Dual-mode Three.js 3D globe and switchable Leaflet map supporting multi-facet filtering and event replay.
-- Scheduled RSS ingestion paired with Google Gemini news summarization, forex impact scoring, and Twelve Data sparklines.
-- Real-time Firebase Firestore listeners alongside seven environmental overlays (wind, temperature, AQI, SST, USGS earthquakes, NASA EONET wildfires and storms).
-
-| Forex Markets Panel | USGS Seismic 3D Overlay |
-|---|---|
-| <img src="./assets/projects/impactglobe/screenshot-01.webp" alt="ImpactGlobe Markets Forex Sparklines" width="460" /> | <img src="./assets/projects/impactglobe/screenshot-02.webp" alt="ImpactGlobe USGS Earthquakes 3D Overlay" width="460" /> |
-
+<summary>Technical Highlights &amp; Secondary Gallery</summary>
+<ul>
+  <li>Dual-mode Three.js 3D globe and switchable Leaflet map supporting multi-facet filtering and event replay.</li>
+  <li>Scheduled RSS ingestion paired with Google Gemini news summarization, forex impact scoring, and Twelve Data sparklines.</li>
+  <li>Real-time Firebase Firestore listeners alongside seven environmental overlays (wind, temperature, AQI, SST, USGS earthquakes, NASA EONET).</li>
+</ul>
+<p><strong>Markets Panel</strong><br/><img src="./assets/projects/impactglobe/screenshot-01.webp" alt="ImpactGlobe Markets Forex Sparklines" width="100%" /></p>
+<p><strong>USGS Seismic Overlay</strong><br/><img src="./assets/projects/impactglobe/screenshot-02.webp" alt="ImpactGlobe USGS Earthquakes 3D Overlay" width="100%" /></p>
 </details>
-
----
-
-`02 // COMMUNITY SAFETY & MOBILE AI ARCHITECTURE`
-### HemiSphere *(Flutter Web Preview)*
-
-<a href="https://hemisphere-dev.vercel.app">
-  <img src="./assets/projects/hemisphere/cover.webp" alt="HemiSphere Flutter web community map showing locality search and location-based incident markers" width="100%" />
-</a>
-
-Smart community platform combining location-tagged incident reporting, interactive neighborhood maps, community messaging, and an on-device mobile AI architecture. *The cover shows the deployed Flutter web preview; native mobile TensorFlow Lite inference and native SOS workflows target Android mobile builds and are not verified by the web screenshot.*
-
+</td>
+<td width="50%" valign="top">
+<a href="https://hemisphere-dev.vercel.app"><img src="./assets/projects/hemisphere/cover.webp" alt="HemiSphere Flutter web community map showing locality search and location-based incident markers" width="378" /></a>
+<h3>HemiSphere <em>(Flutter Web Preview)</em></h3>
+<p>Smart community platform combining location-tagged incident reporting, interactive neighborhood maps, community messaging, and an on-device mobile AI architecture. <em>Cover shows Flutter web preview; native TFLite &amp; SOS target Android.</em></p>
 <p>
-  <a href="https://docs.flutter.dev/"><img src="./assets/icons/technologies/flutter.svg" alt="Flutter" width="28" /></a>
-  <a href="https://dart.dev/guides"><img src="./assets/icons/technologies/dart.svg" alt="Dart" width="28" /></a>
-  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase" width="28" /></a>
-  <a href="https://ai.google.dev/edge/litert"><img src="./assets/icons/technologies/tflite.svg" alt="TensorFlow Lite" width="28" /></a>
-  <a href="https://docs.mapbox.com/"><img src="./assets/icons/technologies/mapbox.svg" alt="Mapbox" width="28" /></a>
+  <a href="https://docs.flutter.dev/"><img src="./assets/icons/technologies/flutter.svg" alt="Flutter" width="24" /></a>
+  <a href="https://dart.dev/guides"><img src="./assets/icons/technologies/dart.svg" alt="Dart" width="24" /></a>
+  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase" width="24" /></a>
+  <a href="https://ai.google.dev/edge/litert"><img src="./assets/icons/technologies/tflite.svg" alt="TensorFlow Lite" width="24" /></a>
+  <a href="https://docs.mapbox.com/"><img src="./assets/icons/technologies/mapbox.svg" alt="Mapbox" width="24" /></a>
 </p>
-
-**Links:** [Flutter Web Preview](https://hemisphere-dev.vercel.app) &middot; [Source Code](https://github.com/KrishMistry18/Hemisphere)
-
+<p><strong>Links:</strong> <a href="https://hemisphere-dev.vercel.app">Web Preview</a> &middot; <a href="https://github.com/KrishMistry18/Hemisphere">Source Code</a></p>
 <details>
-<summary>Technical Highlights &amp; Auth Screen Capture</summary>
-
-- Mobile architecture integrates on-device `tflite_flutter` (MobileNetV3 CNN) for incident image and waste classification plus neural emissions estimation.
-- Interactive `flutter_map` + Mapbox views, neighborhood reporting markers, SOS trigger design, and real-time Cloud Firestore community feed &amp; messaging.
-
-<p><img src="./assets/projects/hemisphere/screenshot-01.webp" alt="HemiSphere Flutter Web Sign-In Screen" width="260" /></p>
-
+<summary>Technical Highlights &amp; Auth Capture</summary>
+<ul>
+  <li>Mobile architecture integrates on-device <code>tflite_flutter</code> (MobileNetV3 CNN) for incident/waste classification and neural emissions estimation.</li>
+  <li>Interactive <code>flutter_map</code> + Mapbox views, neighborhood markers, SOS trigger design, and Cloud Firestore community feed &amp; messaging.</li>
+</ul>
+<p><img src="./assets/projects/hemisphere/screenshot-01.webp" alt="HemiSphere Flutter Web Sign-In Screen" width="220" /></p>
 </details>
+</td>
+</tr>
+</table>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/labels/flagship-more-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/labels/flagship-more-light.svg" /><img src="./assets/components/labels/flagship-more-dark.svg" alt="Explore More Flagship Projects — 4 Additional Engineering Showcases" width="94%" align="absmiddle" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/cat-icon-flagship-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/cat-icon-flagship-light.svg" /><img src="./assets/components/icons/cat-icon-flagship-dark.svg" alt="" width="18" align="absmiddle" /></picture>&nbsp;<strong>Explore More Flagship Projects</strong> &middot; 4 additional showcases</summary>
 
-`03 // COMPUTER VISION CROWD TELEMETRY`
-### CrowdPulse *(Passkey-Protected Live Space)*
-
-<a href="https://krishmistry18-crowdpulse.hf.space/">
-  <img src="./assets/projects/crowdpulse/cover.webp" alt="CrowdPulse live analysis dashboard snapshot showing person detection boxes, group tracking, density, flow speed, and chaos metrics" width="100%" />
-</a>
-
-Computer vision video analysis system performing YOLOv8 person detection, multi-object tracking, crowd density estimation, directional chaos analysis, and hotspot zone alerts. *Displayed metrics represent a captured live dashboard demonstration snapshot rather than a validated accuracy benchmark.*
-
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://krishmistry18-crowdpulse.hf.space/"><img src="./assets/projects/crowdpulse/cover.webp" alt="CrowdPulse live analysis dashboard snapshot showing person detection boxes, group tracking, density, flow speed, and chaos metrics" width="378" /></a>
+<h3>CrowdPulse <em>(Passkey-Protected Live Space)</em></h3>
+<p>Computer vision video analysis system performing YOLOv8 person detection, multi-object tracking, crowd density estimation, directional chaos analysis, and hotspot zone alerts. <em>Displayed metrics represent a captured demo snapshot rather than a benchmark.</em></p>
 <p>
-  <a href="https://docs.python.org/3/"><img src="./assets/icons/technologies/python.svg" alt="Python" width="28" /></a>
-  <a href="https://flask.palletsprojects.com/"><img src="./assets/icons/technologies/flask.svg" alt="Flask" width="28" /></a>
-  <a href="https://docs.ultralytics.com/"><img src="./assets/icons/technologies/yolov8.svg" alt="YOLOv8" width="28" /></a>
-  <a href="https://pytorch.org/docs/"><img src="./assets/icons/technologies/pytorch.svg" alt="PyTorch" width="28" /></a>
-  <a href="https://docs.opencv.org/"><img src="./assets/icons/technologies/opencv.svg" alt="OpenCV" width="28" /></a>
+  <a href="https://docs.python.org/3/"><img src="./assets/icons/technologies/python.svg" alt="Python" width="24" /></a>
+  <a href="https://flask.palletsprojects.com/"><img src="./assets/icons/technologies/flask.svg" alt="Flask" width="24" /></a>
+  <a href="https://docs.ultralytics.com/"><img src="./assets/icons/technologies/yolov8.svg" alt="YOLOv8" width="24" /></a>
+  <a href="https://pytorch.org/docs/"><img src="./assets/icons/technologies/pytorch.svg" alt="PyTorch" width="24" /></a>
+  <a href="https://docs.opencv.org/"><img src="./assets/icons/technologies/opencv.svg" alt="OpenCV" width="24" /></a>
 </p>
-
-**Links:** [Live Demo (Passkey-Protected)](https://krishmistry18-crowdpulse.hf.space/) &middot; [Source Code](https://github.com/KrishMistry18/CrowdPulse)
-
+<p><strong>Links:</strong> <a href="https://krishmistry18-crowdpulse.hf.space/">Live Demo (Passkey-Protected)</a> &middot; <a href="https://github.com/KrishMistry18/CrowdPulse">Source Code</a></p>
 <details>
 <summary>Technical Highlights</summary>
-
-- Runs YOLOv8 (`yolov8m`), PyTorch, OpenCV, and `supervision` multi-object tracking inside user-defined hotspot regions of interest.
-- Computes crowd density, flow speed, and directional variance against baseline thresholds to emit `NORMAL`, `WARNING`, and `CRITICAL` state updates inside a containerized Flask dashboard.
-
+<ul>
+  <li>Runs YOLOv8 (<code>yolov8m</code>), PyTorch, OpenCV, and <code>supervision</code> multi-object tracking inside user-defined hotspot regions of interest.</li>
+  <li>Computes crowd density, flow speed, and directional variance against thresholds inside a containerized Flask dashboard.</li>
+</ul>
 </details>
-
----
-
-`04 // MULTIMODAL PHARMACEUTICAL RESEARCH PROTOTYPE`
-### MediShelfAI *(Local Execution Prototype)*
-
-> **Educational, Non-Clinical Prototype:** Uses NLM RxNav / FDA DailyMed reference records alongside synthetic Arrhenius storage-risk scenarios; not clinically validated or intended for diagnostic/medical advice. No public hosted deployment exists.
-
-<a href="https://github.com/KrishMistry18/MediShelfAI">
-  <img src="./assets/projects/medishelfai/cover.webp" alt="MediShelfAI local Optical Packaging Scanner identifying test fixture packaging with similarity score" width="100%" />
-</a>
-
-Full-stack multimodal packaging identification and storage-excursion assessment workbench combining MobileNetV3-Small classification, EasyOCR text extraction, SQLite FTS5 reconciliation across 27,326 medicine records, and educational storage-risk modeling.
-
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KrishMistry18/MediShelfAI"><img src="./assets/projects/medishelfai/cover.webp" alt="MediShelfAI local Optical Packaging Scanner identifying test fixture packaging with similarity score" width="378" /></a>
+<h3>MediShelfAI <em>(Local Execution Prototype)</em></h3>
+<p><strong>Educational, Non-Clinical Prototype:</strong> Uses NLM RxNav / FDA DailyMed reference records alongside synthetic Arrhenius scenarios; not clinically validated or intended for medical advice. No public hosted deployment exists.</p>
+<p>Multimodal packaging identification and storage-excursion workbench combining MobileNetV3-Small, EasyOCR, and SQLite FTS5 reconciliation across 27,326 records.</p>
 <p>
-  <a href="https://react.dev/"><img src="./assets/icons/technologies/react.svg" alt="React" width="28" /></a>
-  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/icons/technologies/typescript.svg" alt="TypeScript" width="28" /></a>
-  <a href="https://fastapi.tiangolo.com/"><img src="./assets/icons/technologies/fastapi.svg" alt="FastAPI" width="28" /></a>
-  <a href="https://pytorch.org/docs/"><img src="./assets/icons/technologies/pytorch.svg" alt="PyTorch" width="28" /></a>
-  <a href="https://docs.opencv.org/"><img src="./assets/icons/technologies/opencv.svg" alt="OpenCV" width="28" /></a>
-  <a href="https://www.sqlite.org/docs.html"><img src="./assets/icons/technologies/sqlite.svg" alt="SQLite" width="28" /></a>
+  <a href="https://react.dev/"><img src="./assets/icons/technologies/react.svg" alt="React" width="24" /></a>
+  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/icons/technologies/typescript.svg" alt="TypeScript" width="24" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="./assets/icons/technologies/fastapi.svg" alt="FastAPI" width="24" /></a>
+  <a href="https://pytorch.org/docs/"><img src="./assets/icons/technologies/pytorch.svg" alt="PyTorch" width="24" /></a>
+  <a href="https://docs.opencv.org/"><img src="./assets/icons/technologies/opencv.svg" alt="OpenCV" width="24" /></a>
+  <a href="https://www.sqlite.org/docs.html"><img src="./assets/icons/technologies/sqlite.svg" alt="SQLite" width="24" /></a>
 </p>
-
-**Link:** [Source Code](https://github.com/KrishMistry18/MediShelfAI) *(local execution &amp; Docker Compose / Render blueprint config)*
-
+<p><strong>Link:</strong> <a href="https://github.com/KrishMistry18/MediShelfAI">Source Code</a> <em>(local execution &amp; Docker Compose config)</em></p>
 <details>
-<summary>Technical Highlights &amp; Secondary Local Execution Captures</summary>
-
-- Reconciles MobileNetV3 packaging classification and OpenCV CLAHE + EasyOCR text against a 27,326-record SQLite FTS5 reference index (`CONFIRMED` / `PARTIAL` / `DIVERGENT` / `UNCONFIRMED`).
-- Pairs deterministic USP monograph bounds with a synthetic-data `GradientBoostingClassifier` storage-risk pipeline and a documented 92-test `pytest` backend suite (`tests/backend`).
-
-| Multimodal Evidence Breakdown | Storage Excursion Assessment |
-|---|---|
-| <img src="./assets/projects/medishelfai/screenshot-01.webp" alt="MediShelfAI MobileNetV3 and EasyOCR Evidence Breakdown" width="460" /> | <img src="./assets/projects/medishelfai/screenshot-02.webp" alt="MediShelfAI Dual-Track Monograph and GBDT Storage Excursion Assessment" width="460" /> |
-
+<summary>Technical Highlights &amp; Local Captures</summary>
+<ul>
+  <li>Reconciles MobileNetV3 classification and OpenCV CLAHE + EasyOCR text against a 27,326-record SQLite FTS5 reference index.</li>
+  <li>Pairs USP monograph bounds with a synthetic-data <code>GradientBoostingClassifier</code> pipeline and a documented 92-test <code>pytest</code> suite.</li>
+</ul>
+<p><strong>Evidence Breakdown</strong><br/><img src="./assets/projects/medishelfai/screenshot-01.webp" alt="MediShelfAI MobileNetV3 and EasyOCR Evidence Breakdown" width="100%" /></p>
+<p><strong>Storage Assessment</strong><br/><img src="./assets/projects/medishelfai/screenshot-02.webp" alt="MediShelfAI Storage Excursion Assessment" width="100%" /></p>
 </details>
-
----
-
-`05 // FLEET & DISPATCH OPERATIONS`
-### TransitOps
-
-<a href="https://transit-ops-mu-liard.vercel.app">
-  <img src="./assets/projects/transitops/cover.webp" alt="TransitOps Admin Command Centre dashboard showing fleet overview and zero-state seeded console" width="100%" />
-</a>
-
-Operations management console unifying fleet registry, driver records, trip dispatch lifecycle, fuel/maintenance logging, audit trails, and role-based access control. *The public Admin Demo currently renders authentic zero-state database records without synthetic production mutations.*
-
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://transit-ops-mu-liard.vercel.app"><img src="./assets/projects/transitops/cover.webp" alt="TransitOps Admin Command Centre dashboard showing fleet overview and zero-state seeded console" width="378" /></a>
+<h3>TransitOps</h3>
+<p>Operations management console unifying fleet registry, driver records, trip dispatch lifecycle, fuel/maintenance logging, audit trails, and RBAC. <em>Public Admin Demo renders authentic zero-state database records without synthetic mutations.</em></p>
 <p>
-  <a href="https://react.dev/"><img src="./assets/icons/technologies/react.svg" alt="React" width="28" /></a>
-  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/icons/technologies/typescript.svg" alt="TypeScript" width="28" /></a>
-  <a href="https://tanstack.com/router/latest"><img src="./assets/icons/technologies/tanstack.svg" alt="TanStack Router and Query" width="28" /></a>
-  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Realtime Database" width="28" /></a>
-  <a href="https://recharts.org/"><img src="./assets/icons/technologies/recharts.svg" alt="Recharts" width="28" /></a>
+  <a href="https://react.dev/"><img src="./assets/icons/technologies/react.svg" alt="React" width="24" /></a>
+  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/icons/technologies/typescript.svg" alt="TypeScript" width="24" /></a>
+  <a href="https://tanstack.com/router/latest"><img src="./assets/icons/technologies/tanstack.svg" alt="TanStack Router and Query" width="24" /></a>
+  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Realtime Database" width="24" /></a>
+  <a href="https://recharts.org/"><img src="./assets/icons/technologies/recharts.svg" alt="Recharts" width="24" /></a>
 </p>
-
-**Links:** [Live Demo](https://transit-ops-mu-liard.vercel.app) &middot; [Source Code](https://github.com/KrishMistry18/TransitOps)
-
+<p><strong>Links:</strong> <a href="https://transit-ops-mu-liard.vercel.app">Live Demo</a> &middot; <a href="https://github.com/KrishMistry18/TransitOps">Source Code</a></p>
 <details>
-<summary>Technical Highlights &amp; Secondary Console Captures</summary>
-
-- Role-based Firebase Auth &amp; Realtime Database workflow supporting admin approvals, audit logs, vehicle lifecycle states, and fuel anomaly checks.
-- Includes Recharts telemetry views, validated PapaParse CSV import workflows, and one-click CSV/PDF operational report exports (`jsPDF`).
-
-| Dark Sign-In Console | Analytics Operations View |
-|---|---|
-| <img src="./assets/projects/transitops/screenshot-01.webp" alt="TransitOps Dark Sign-In Console" width="460" /> | <img src="./assets/projects/transitops/screenshot-02.webp" alt="TransitOps Analytics Dashboard" width="460" /> |
-
+<summary>Technical Highlights &amp; Console Captures</summary>
+<ul>
+  <li>Role-based Firebase Auth &amp; Realtime Database workflow supporting admin approvals, audit logs, vehicle lifecycle states, and fuel anomaly checks.</li>
+  <li>Includes Recharts telemetry views, validated PapaParse CSV imports, and CSV/PDF operational report exports (<code>jsPDF</code>).</li>
+</ul>
+<p><strong>Sign-In Console</strong><br/><img src="./assets/projects/transitops/screenshot-01.webp" alt="TransitOps Dark Sign-In Console" width="100%" /></p>
+<p><strong>Analytics View</strong><br/><img src="./assets/projects/transitops/screenshot-02.webp" alt="TransitOps Analytics Dashboard" width="100%" /></p>
 </details>
-
----
-
-`06 // GEOSPATIAL ROUTING & ITINERARY PLATFORM · COLLOQUIUM '25 RUNNER-UP`
-### HeritageGuide
-
-<a href="https://heritage-guide.vercel.app/">
-  <img src="./assets/projects/heritageguide/cover.webp" alt="HeritageGuide interactive Leaflet and OpenStreetMap city discovery map with POI markers and directions" width="100%" />
-</a>
-
-City discovery and travel planning platform integrating OpenStreetMap views, multi-mode OSRM routing, multi-day itinerary building, attraction slot reservations, and the keyword-driven **Roamly** travel assistant. **Awarded Runner-Up (2nd Prize)** in the *IT for Good Governance* track at SFIT Colloquium '25.
-
+</td>
+<td width="50%" valign="top">
+<a href="https://heritage-guide.vercel.app/"><img src="./assets/projects/heritageguide/cover.webp" alt="HeritageGuide interactive Leaflet and OpenStreetMap city discovery map with POI markers and directions" width="378" /></a>
+<h3>HeritageGuide</h3>
+<p>City discovery and travel platform integrating OpenStreetMap views, multi-mode OSRM routing, itinerary planning, slot reservations, and the keyword-driven <strong>Roamly</strong> assistant. <strong>Colloquium '25 Runner-Up (2nd Prize)</strong>, <em>IT for Good Governance</em>.</p>
 <p>
-  <a href="https://docs.djangoproject.com/"><img src="./assets/icons/technologies/django.svg" alt="Django" width="28" /></a>
-  <a href="https://docs.python.org/3/"><img src="./assets/icons/technologies/python.svg" alt="Python" width="28" /></a>
-  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Firestore" width="28" /></a>
-  <a href="https://leafletjs.com/"><img src="./assets/icons/technologies/leaflet.svg" alt="Leaflet" width="28" /></a>
-  <a href="https://project-osrm.org/"><img src="./assets/icons/technologies/osrm.svg" alt="OSRM Routing" width="28" /></a>
+  <a href="https://docs.djangoproject.com/"><img src="./assets/icons/technologies/django.svg" alt="Django" width="24" /></a>
+  <a href="https://docs.python.org/3/"><img src="./assets/icons/technologies/python.svg" alt="Python" width="24" /></a>
+  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Firestore" width="24" /></a>
+  <a href="https://leafletjs.com/"><img src="./assets/icons/technologies/leaflet.svg" alt="Leaflet" width="24" /></a>
+  <a href="https://project-osrm.org/"><img src="./assets/icons/technologies/osrm.svg" alt="OSRM Routing" width="24" /></a>
 </p>
-
-**Links:** [Live Demo](https://heritage-guide.vercel.app/) &middot; [Source Code](https://github.com/KrishMistry18/HeritageGuide)
-
+<p><strong>Links:</strong> <a href="https://heritage-guide.vercel.app/">Live Demo</a> &middot; <a href="https://github.com/KrishMistry18/HeritageGuide">Source Code</a></p>
 <details>
-<summary>Technical Highlights &amp; Secondary Gallery (Pathfindr &amp; Roamly)</summary>
-
-- Keyless default Leaflet + OpenStreetMap rendering with driving, walking, cycling, and transit directions powered by OSRM.
-- Multi-day **Pathfindr** planner, Firestore-backed slot booking, and the keyword-driven **Roamly** assistant querying live POI collections by city and category.
-
-| Pathfindr Multi-City Planner | Roamly Keyword Travel Assistant |
-|---|---|
-| <img src="./assets/projects/heritageguide/screenshot-01.webp" alt="HeritageGuide Pathfindr Multi-City Itinerary Builder" width="460" /> | <img src="./assets/projects/heritageguide/screenshot-02.webp" alt="HeritageGuide Roamly Travel Assistant" width="460" /> |
-
+<summary>Technical Highlights &amp; Secondary Gallery</summary>
+<ul>
+  <li>Keyless default Leaflet + OpenStreetMap rendering with driving, walking, cycling, and transit directions powered by OSRM.</li>
+  <li>Multi-day <strong>Pathfindr</strong> planner, Firestore-backed slot booking, and the keyword-driven <strong>Roamly</strong> assistant querying POI collections.</li>
+</ul>
+<p><strong>Pathfindr Planner</strong><br/><img src="./assets/projects/heritageguide/screenshot-01.webp" alt="HeritageGuide Pathfindr Multi-City Itinerary Builder" width="100%" /></p>
+<p><strong>Roamly Assistant</strong><br/><img src="./assets/projects/heritageguide/screenshot-02.webp" alt="HeritageGuide Roamly Travel Assistant" width="100%" /></p>
 </details>
+</td>
+</tr>
+</table>
 
 </details>
 
 ### Explore More Projects
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/directory/dir-01-ai-ml-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/directory/dir-01-ai-ml-light.svg" /><img src="./assets/components/directory/dir-01-ai-ml-dark.svg" alt="01 AI, ML and Intelligent Systems (4 Projects)" width="94%" align="absmiddle" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/cat-icon-ai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/cat-icon-ai-light.svg" /><img src="./assets/components/icons/cat-icon-ai-dark.svg" alt="" width="18" align="absmiddle" /></picture>&nbsp;<strong>AI, ML &amp; Intelligent Systems</strong> &middot; 4 projects</summary>
 
 - **[AyurWell](https://github.com/KrishMistry18/AyurWell)** — Full-stack Ayurvedic wellness platform with dosha assessments, meal planning, wellness analytics, PDF exports, and a Claude-assisted coach with fallback. (`React 18` &middot; `TypeScript` &middot; `Tailwind CSS` &middot; `Django REST Framework` &middot; `Python` &middot; `Claude API`)
 - **[ATMOS](https://github.com/KrishMistry18/ATMOS)** *(Prototype / Simulation)* — Frontend-first prototype monitoring and rule-based anomaly-detection console for simulated weather station temperature, pressure, and humidity telemetry. (`React 19` &middot; `TypeScript` &middot; `TanStack Start` &middot; `TanStack Router` &middot; `Tailwind CSS` &middot; `Recharts`)
@@ -291,7 +231,7 @@ City discovery and travel planning platform integrating OpenStreetMap views, mul
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/directory/dir-02-fullstack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/directory/dir-02-fullstack-light.svg" /><img src="./assets/components/directory/dir-02-fullstack-dark.svg" alt="02 Full-Stack and Enterprise Applications (6 Projects)" width="94%" align="absmiddle" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/cat-icon-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/cat-icon-code-light.svg" /><img src="./assets/components/icons/cat-icon-code-dark.svg" alt="" width="18" align="absmiddle" /></picture>&nbsp;<strong>Full-Stack &amp; Enterprise Applications</strong> &middot; 6 projects</summary>
 
 - **[StockSense](https://github.com/KrishMistry18/StockSense)** — Multi-warehouse inventory operations platform featuring transactional RPC stock movements, an append-only ledger, replenishment analytics, and PostgreSQL RLS. (`React 19` &middot; `TypeScript` &middot; `TanStack Start` &middot; `Supabase` &middot; `PostgreSQL`)
 - **[MineCare](https://github.com/KrishMistry18/MineCare)** *(Simulated Telemetry Prototype)* — Prototype IoT mine-safety helmet monitoring console streaming simulated environmental and biometric telemetry across 16 helmet units via a hardware-decoupled provider. (`React 19` &middot; `TypeScript` &middot; `Vite` &middot; `Tailwind CSS` &middot; `Recharts`)
@@ -303,7 +243,7 @@ City discovery and travel planning platform integrating OpenStreetMap views, mul
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/directory/dir-03-mobile-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/directory/dir-03-mobile-light.svg" /><img src="./assets/components/directory/dir-03-mobile-dark.svg" alt="03 Mobile, Desktop and Browser Extensions (3 Projects)" width="94%" align="absmiddle" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/cat-icon-device-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/cat-icon-device-light.svg" /><img src="./assets/components/icons/cat-icon-device-dark.svg" alt="" width="18" align="absmiddle" /></picture>&nbsp;<strong>Mobile, Desktop &amp; Browser Extensions</strong> &middot; 3 projects</summary>
 
 - **[MindScape](https://github.com/KrishMistry18/MindScape)** — Mental health and emotional well-being tracker pairing an Expo/React Native Android client with an Express, MongoDB, and Firebase auth backend. (`TypeScript` &middot; `React Native / Expo` &middot; `Node.js` &middot; `Express.js` &middot; `MongoDB` &middot; `Firebase`)
 - **[Nexus-Financial](https://github.com/KrishMistry18/Nexus-Financial)** *(Desktop ATM Simulator)* — Desktop ATM banking simulator with multi-step onboarding, card/PIN verification, ledger-computed balances, and transaction operations. (`Java` &middot; `Java Swing` &middot; `MySQL`)
@@ -312,182 +252,108 @@ City discovery and travel planning platform integrating OpenStreetMap views, mul
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/directory/dir-04-academic-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/directory/dir-04-academic-light.svg" /><img src="./assets/components/directory/dir-04-academic-dark.svg" alt="04 Academic, Open Source and Practice (2 Projects)" width="94%" align="absmiddle" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/cat-icon-book-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/cat-icon-book-light.svg" /><img src="./assets/components/icons/cat-icon-book-dark.svg" alt="" width="18" align="absmiddle" /></picture>&nbsp;<strong>Academic, Open Source &amp; Practice</strong> &middot; 2 projects</summary>
 
 - **[DSA](https://github.com/KrishMistry18/DSA)** — Data Structures &amp; Algorithms solutions from LeetCode and GeeksforGeeks in Python, organized by problem number and auto-synced via LeetHub. (`Python`)
 - **[SheCanFoundation](https://github.com/KrishMistry18/SheCanFoundation)** — Static informational landing page built for the She Can Foundation social-impact initiative. (`HTML5` &middot; `CSS3`)
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/sections/sec-03-experience-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/sections/sec-03-experience-light.svg" />
-  <img src="./assets/components/sections/sec-03-experience-dark.svg" alt="03 Experience Timeline" width="100%" />
-</picture>
-
-## Professional Journey
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/experience/exp-orelse-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/experience/exp-orelse-light.svg" />
-  <img src="./assets/components/experience/exp-orelse-dark.svg" alt="OVA × ORELSE — AI/ML Developer Intern (20 July 2026 to 19 October 2026)" width="100%" />
-</picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-experience-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-experience-light.svg" /><img src="./assets/components/icons/sec-icon-experience-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;Professional Journey
 
 <p>
-  <img src="./assets/organizations/experience/orelse.webp" alt="ORELSE logo" width="28" align="absmiddle" /> &nbsp;<strong>OVA &times; ORELSE &mdash; AI/ML Developer Intern</strong> &middot; <code>20 July 2026 &ndash; 19 October 2026</code> (3 months) &middot; <strong>Status:</strong> Completed<br/>
-  Contributed to AI/ML and natural language processing workflows, including data preprocessing, structured analysis, model evaluation, experimentation, and technical documentation.<br/>
-  <sub><strong>Domains:</strong> Applied AI/ML &middot; Natural Language Processing &middot; Data Preprocessing &middot; Experimentation</sub>
+  <img src="./assets/organizations/experience/orelse.webp" alt="ORELSE logo" width="28" align="absmiddle" /> &nbsp;<strong>OVA &times; ORELSE &mdash; AI/ML Developer Intern</strong><br/>
+  <code>20 July 2026 &ndash; 19 October 2026</code> &middot; Three-month internship (Completed)<br/>
+  Contributed to AI/ML and natural language processing workflows covering data preprocessing, structured analysis, model evaluation, experimentation, and technical documentation.
 </p>
 
 <details>
 <summary>Verified Technical Contributions &mdash; OVA &times; ORELSE</summary>
 
-- Executed applied AI/ML and natural language processing workflows covering data preprocessing, exploratory analysis, model evaluation, controlled experimentation, and technical documentation.
+- Executed applied AI/ML and natural language processing workflows across data preprocessing, exploratory analysis, model evaluation, controlled experimentation, and technical documentation.
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/experience/exp-flyrank-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/experience/exp-flyrank-light.svg" />
-  <img src="./assets/components/experience/exp-flyrank-dark.svg" alt="FlyRank AI — Machine Learning Engineering Intern (1 July to 13 September 2026, Featured Completed)" width="100%" />
-</picture>
+---
 
 <p>
-  <img src="./assets/organizations/experience/flyrank.webp" alt="FlyRank AI logo" width="38" align="absmiddle" /> &nbsp;<strong>FlyRank AI &mdash; Machine Learning Engineering Intern</strong> &middot; <code>1 July &ndash; 13 September 2026</code> &middot; <strong>Status:</strong> Completed<br/>
-  <strong>Accepted Capstone:</strong> Google Search Ranking &amp; Discoverability Capstone &middot; <strong>Recognition:</strong> CEO Recommendation<br/>
-  Built applied ML exercises, AI fluency workflows, Model Context Protocol integrations, and portfolio automation assistants documented in the public repository.<br/>
-  <sub><strong>Domains:</strong> Machine Learning &middot; AI Fluency &middot; Model Context Protocol &middot; Workflow Automation</sub>
+  <img src="./assets/organizations/experience/flyrank.webp" alt="FlyRank AI logo" width="38" align="absmiddle" /> &nbsp;<strong>FlyRank AI &mdash; Machine Learning Engineering Intern</strong><br/>
+  <code>ML Track: 1 July &ndash; 3 September 2026</code> &middot; <code>AI Fluency Track: 1 July &ndash; 13 September 2026</code> &middot; Both tracks completed<br/>
+  Completed 36 applied assignments, 183+ project hours, and six Anthropic Academy courses alongside an accepted Google Search Ranking &amp; Discoverability Capstone and CEO recommendation.
 </p>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/components/experience/flyrank-metrics-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/components/experience/flyrank-metrics-light.svg" />
-    <img src="./assets/components/experience/flyrank-metrics-dark.svg" alt="FlyRank Highlights: 36 assignments, 183+ project hours, 6 Anthropic Academy courses" width="460" />
+    <img src="./assets/components/experience/flyrank-metrics-dark.svg" alt="FlyRank Highlights: 36 assignments, 183+ project hours, 6 Anthropic Academy courses" width="440" />
   </picture>
 </div>
 
 <details>
-<summary>Tracks &amp; Public Work Repository &mdash; FlyRank AI</summary>
+<summary>Track Breakdown &amp; Public Work Repository &mdash; FlyRank AI</summary>
 
-- **Machine Learning Internship Track (`1 July – 3 September 2026`, Completed):** Delivered practical ML assignments and accepted Google Search Ranking &amp; Discoverability Capstone.
-- **AI Fluency Track (`1 July – 13 September 2026`, Completed):** Distinct AI Fluency track continuing past the 3 September ML end date across 6 Anthropic Academy courses and workflow automation tasks.
-- **Public Work Repository:** [KrishMistry18/Flyrank-ML](https://github.com/KrishMistry18/Flyrank-ML) — Documents machine learning exercises, AI fluency activities, MCP integrations, portfolio assistant development, and **Ask Krish AI** *(distinct repository work separate from the accepted capstone)*.
+- **Machine Learning Internship Track (`1 July – 3 September 2026`, Completed):** Practical ML assignments and accepted Google Search Ranking &amp; Discoverability Capstone.
+- **AI Fluency Track (`1 July – 13 September 2026`, Completed):** Separate fluency track spanning six Anthropic Academy courses and automation workflows.
+- **Public Work Repository:** [KrishMistry18/Flyrank-ML](https://github.com/KrishMistry18/Flyrank-ML) — Documents machine learning exercises, AI fluency workflows, Model Context Protocol integrations, portfolio automation assistants, and **Ask Krish AI** *(kept distinct from the accepted capstone)*.
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/experience/exp-inamigos-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/experience/exp-inamigos-light.svg" />
-  <img src="./assets/components/experience/exp-inamigos-dark.svg" alt="InAmigos Foundation — Web Development Intern (3 June to 18 June 2026)" width="100%" />
-</picture>
+---
 
 <p>
-  <img src="./assets/organizations/experience/inamigos.webp" alt="InAmigos Foundation logo" width="28" align="absmiddle" /> &nbsp;<strong>InAmigos Foundation &mdash; Web Development Intern</strong> &middot; <code>3 June 2026 &ndash; 18 June 2026</code> &middot; <strong>Status:</strong> Completed<br/>
-  Contributed to web development activities supporting digital platforms and community-focused social-impact initiatives.<br/>
-  <sub><strong>Domains:</strong> Web Development &middot; Frontend Markup &amp; Responsive Platforms</sub>
+  <img src="./assets/organizations/experience/inamigos.webp" alt="InAmigos Foundation logo" width="28" align="absmiddle" /> &nbsp;<strong>InAmigos Foundation &mdash; Web Development Intern</strong><br/>
+  <code>3 June 2026 &ndash; 18 June 2026</code> &middot; Completed<br/>
+  Contributed to web development activities supporting digital platforms and community-focused social-impact initiatives.
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/sections/sec-04-skills-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/sections/sec-04-skills-light.svg" />
-  <img src="./assets/components/sections/sec-04-skills-dark.svg" alt="04 Technical Arsenal" width="100%" />
-</picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-skills-light.svg" /><img src="./assets/components/icons/sec-icon-skills-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;Technical Arsenal
 
-## Technical Arsenal
+**Languages**<br/>
+<a href="https://en.cppreference.com/w/c"><img src="./assets/badges/for-the-badge/c.svg" alt="C" height="28" /></a>
+<a href="https://en.cppreference.com/w/cpp"><img src="./assets/badges/for-the-badge/cplusplus.svg" alt="C++" height="28" /></a>
+<a href="https://dev.java/learn/"><img src="./assets/badges/for-the-badge/java.svg" alt="Java" height="28" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/badges/for-the-badge/javascript.svg" alt="JavaScript" height="28" /></a>
+<a href="https://www.typescriptlang.org/docs/"><img src="./assets/badges/for-the-badge/typescript.svg" alt="TypeScript" height="28" /></a>
+<a href="https://docs.python.org/3/"><img src="./assets/badges/for-the-badge/python.svg" alt="Python" height="28" /></a>
+<a href="https://dart.dev/guides"><img src="./assets/badges/for-the-badge/dart.svg" alt="Dart" height="28" /></a>
 
-<p><sub>Verified engineering technologies across eight domains, linked to official documentation using local flat-square SVG badges.</sub></p>
+**Frontend &amp; Mobile**<br/>
+<a href="https://nextjs.org/docs"><img src="./assets/badges/for-the-badge/nextjs.svg" alt="Next.js" height="28" /></a>
+<a href="https://docs.flutter.dev/"><img src="./assets/badges/for-the-badge/flutter.svg" alt="Flutter" height="28" /></a>
+<a href="https://threejs.org/docs/"><img src="./assets/badges/for-the-badge/threejs.svg" alt="Three.js" height="28" /></a>
+<a href="https://tailwindcss.com/docs"><img src="./assets/badges/for-the-badge/tailwindcss.svg" alt="Tailwind CSS" height="28" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="./assets/badges/for-the-badge/html5.svg" alt="HTML5" height="28" /></a>
+<a href="https://www.canva.com/"><img src="./assets/badges/for-the-badge/canva.svg" alt="Canva" height="28" /></a>
 
-**A. Programming Languages**<br/>
-<a href="https://docs.python.org/3/"><img src="./assets/badges/tech/python.svg" alt="Python" height="28" /></a>
-<a href="https://dev.java/learn/"><img src="./assets/badges/tech/java.svg" alt="Java" height="28" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/badges/tech/javascript.svg" alt="JavaScript" height="28" /></a>
-<a href="https://www.typescriptlang.org/docs/"><img src="./assets/badges/tech/typescript.svg" alt="TypeScript" height="28" /></a>
-<a href="https://en.cppreference.com/w/c"><img src="./assets/badges/tech/c.svg" alt="C" height="28" /></a>
-<a href="https://en.cppreference.com/w/cpp"><img src="./assets/badges/tech/cplusplus.svg" alt="C++" height="28" /></a>
-<a href="https://www.postgresql.org/docs/current/sql.html"><img src="./assets/badges/tech/sql.svg" alt="SQL" height="28" /></a>
-<a href="https://dart.dev/guides"><img src="./assets/badges/tech/dart.svg" alt="Dart" height="28" /></a>
+**Backend**<br/>
+<a href="https://nodejs.org/docs/latest/api/"><img src="./assets/badges/for-the-badge/nodejs.svg" alt="Node.js" height="28" /></a>
+<a href="https://docs.djangoproject.com/"><img src="./assets/badges/for-the-badge/django.svg" alt="Django" height="28" /></a>
+<a href="https://expressjs.com/"><img src="./assets/badges/for-the-badge/express.svg" alt="Express.js" height="28" /></a>
+<a href="https://flask.palletsprojects.com/"><img src="./assets/badges/for-the-badge/flask.svg" alt="Flask" height="28" /></a>
+<a href="https://docs.npmjs.com/"><img src="./assets/badges/for-the-badge/npm.svg" alt="npm" height="28" /></a>
 
-**B. AI, Machine Learning &amp; Data Science**<br/>
-<a href="https://www.tensorflow.org/api_docs"><img src="./assets/badges/tech/tensorflow.svg" alt="TensorFlow" height="28" /></a>
-<a href="https://ai.google.dev/edge/litert"><img src="./assets/badges/tech/tflite.svg" alt="TensorFlow Lite" height="28" /></a>
-<a href="https://pytorch.org/docs/"><img src="./assets/badges/tech/pytorch.svg" alt="PyTorch" height="28" /></a>
-<a href="https://docs.ultralytics.com/"><img src="./assets/badges/tech/yolov8.svg" alt="YOLOv8" height="28" /></a>
-<a href="https://pytorch.org/vision/main/models/mobilenetv3.html"><img src="./assets/badges/tech/mobilenetv3.svg" alt="MobileNetV3" height="28" /></a>
-<a href="https://docs.opencv.org/"><img src="./assets/badges/tech/opencv.svg" alt="OpenCV" height="28" /></a>
-<a href="https://scikit-learn.org/stable/"><img src="./assets/badges/tech/scikitlearn.svg" alt="Scikit-learn" height="28" /></a>
-<a href="https://pandas.pydata.org/docs/"><img src="./assets/badges/tech/pandas.svg" alt="Pandas" height="28" /></a>
-<a href="https://numpy.org/doc/"><img src="./assets/badges/tech/numpy.svg" alt="NumPy" height="28" /></a>
-<a href="https://supervision.roboflow.com/"><img src="./assets/badges/tech/supervision.svg" alt="Supervision" height="28" /></a>
-<a href="https://ai.google.dev/"><img src="./assets/badges/tech/gemini.svg" alt="Gemini API" height="28" /></a>
-<a href="https://docs.anthropic.com/"><img src="./assets/badges/tech/claude.svg" alt="Claude API" height="28" /></a>
-<a href="https://console.groq.com/docs/overview"><img src="./assets/badges/tech/groq.svg" alt="Groq API" height="28" /></a>
-<a href="https://modelcontextprotocol.io/"><img src="./assets/badges/tech/mcp.svg" alt="Model Context Protocol (MCP)" height="28" /></a>
+**Databases**<br/>
+<a href="https://dev.mysql.com/doc/"><img src="./assets/badges/for-the-badge/mysql.svg" alt="MySQL" height="28" /></a>
+<a href="https://www.sqlite.org/docs.html"><img src="./assets/badges/for-the-badge/sqlite.svg" alt="SQLite" height="28" /></a>
+<a href="https://supabase.com/docs"><img src="./assets/badges/for-the-badge/supabase.svg" alt="Supabase" height="28" /></a>
+<a href="https://www.mongodb.com/docs/"><img src="./assets/badges/for-the-badge/mongodb.svg" alt="MongoDB" height="28" /></a>
+<a href="https://www.postgresql.org/docs/"><img src="./assets/badges/for-the-badge/postgresql.svg" alt="PostgreSQL" height="28" /></a>
 
-**C. Frontend &amp; Mobile Development**<br/>
-<a href="https://react.dev/"><img src="./assets/badges/tech/react.svg" alt="React" height="28" /></a>
-<a href="https://nextjs.org/docs"><img src="./assets/badges/tech/nextjs.svg" alt="Next.js" height="28" /></a>
-<a href="https://docs.flutter.dev/"><img src="./assets/badges/tech/flutter.svg" alt="Flutter" height="28" /></a>
-<a href="https://reactnative.dev/docs/getting-started"><img src="./assets/badges/tech/reactnative.svg" alt="React Native" height="28" /></a>
-<a href="https://docs.expo.dev/"><img src="./assets/badges/tech/expo.svg" alt="Expo" height="28" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="./assets/badges/tech/html5.svg" alt="HTML5" height="28" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="./assets/badges/tech/css3.svg" alt="CSS3" height="28" /></a>
-<a href="https://tailwindcss.com/docs"><img src="./assets/badges/tech/tailwindcss.svg" alt="Tailwind CSS" height="28" /></a>
-<a href="https://vite.dev/guide/"><img src="./assets/badges/tech/vite.svg" alt="Vite" height="28" /></a>
-<a href="https://tanstack.com/"><img src="./assets/badges/tech/tanstack.svg" alt="TanStack Router and Query" height="28" /></a>
+**Cloud &amp; DevOps**<br/>
+<a href="https://firebase.google.com/docs"><img src="./assets/badges/for-the-badge/firebase.svg" alt="Firebase" height="28" /></a>
+<a href="https://vercel.com/docs"><img src="./assets/badges/for-the-badge/vercel.svg" alt="Vercel" height="28" /></a>
+<a href="https://cloud.google.com/docs"><img src="./assets/badges/for-the-badge/googlecloud.svg" alt="Google Cloud" height="28" /></a>
+<a href="https://docs.docker.com/"><img src="./assets/badges/for-the-badge/docker.svg" alt="Docker" height="28" /></a>
+<a href="https://git-scm.com/doc"><img src="./assets/badges/for-the-badge/git.svg" alt="Git" height="28" /></a>
 
-**D. Backend &amp; Real-Time Systems**<br/>
-<a href="https://fastapi.tiangolo.com/"><img src="./assets/badges/tech/fastapi.svg" alt="FastAPI" height="28" /></a>
-<a href="https://docs.djangoproject.com/"><img src="./assets/badges/tech/django.svg" alt="Django" height="28" /></a>
-<a href="https://www.django-rest-framework.org/"><img src="./assets/badges/tech/drf.svg" alt="Django REST Framework" height="28" /></a>
-<a href="https://flask.palletsprojects.com/"><img src="./assets/badges/tech/flask.svg" alt="Flask" height="28" /></a>
-<a href="https://nodejs.org/docs/latest/api/"><img src="./assets/badges/tech/nodejs.svg" alt="Node.js" height="28" /></a>
-<a href="https://expressjs.com/"><img src="./assets/badges/tech/express.svg" alt="Express.js" height="28" /></a>
-<a href="https://restfulapi.net/"><img src="./assets/badges/tech/restapis.svg" alt="REST APIs" height="28" /></a>
-<a href="https://socket.io/docs/v4/"><img src="./assets/badges/tech/socketio.svg" alt="Socket.IO" height="28" /></a>
-<a href="https://webrtc.org/getting-started/overview"><img src="./assets/badges/tech/webrtc.svg" alt="WebRTC" height="28" /></a>
+**AI &amp; Data Science**<br/>
+<a href="https://www.tensorflow.org/api_docs"><img src="./assets/badges/for-the-badge/tensorflow.svg" alt="TensorFlow" height="28" /></a>
+<a href="https://pandas.pydata.org/docs/"><img src="./assets/badges/for-the-badge/pandas.svg" alt="Pandas" height="28" /></a>
+<a href="https://numpy.org/doc/"><img src="./assets/badges/for-the-badge/numpy.svg" alt="NumPy" height="28" /></a>
+<a href="https://matplotlib.org/stable/"><img src="./assets/badges/for-the-badge/matplotlib.svg" alt="Matplotlib" height="28" /></a>
 
-**E. Databases &amp; Data Services**<br/>
-<a href="https://www.postgresql.org/docs/"><img src="./assets/badges/tech/postgresql.svg" alt="PostgreSQL" height="28" /></a>
-<a href="https://dev.mysql.com/doc/"><img src="./assets/badges/tech/mysql.svg" alt="MySQL" height="28" /></a>
-<a href="https://www.mongodb.com/docs/"><img src="./assets/badges/tech/mongodb.svg" alt="MongoDB" height="28" /></a>
-<a href="https://www.sqlite.org/docs.html"><img src="./assets/badges/tech/sqlite.svg" alt="SQLite" height="28" /></a>
-<a href="https://firebase.google.com/docs/firestore"><img src="./assets/badges/tech/firebase.svg" alt="Firebase Firestore and Realtime Database" height="28" /></a>
-<a href="https://supabase.com/docs"><img src="./assets/badges/tech/supabase.svg" alt="Supabase" height="28" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API"><img src="./assets/badges/tech/indexeddb.svg" alt="IndexedDB" height="28" /></a>
-<a href="https://firebase.google.com/docs/auth"><img src="./assets/badges/tech/firebaseauth.svg" alt="Firebase Authentication" height="28" /></a><br/>
-<sub>Includes <code>Firebase Authentication</code> as an identity/RBAC service, distinct from database storage.</sub>
-
-**F. Visualization &amp; Geospatial Systems**<br/>
-<a href="https://threejs.org/docs/"><img src="./assets/badges/tech/threejs.svg" alt="Three.js" height="28" /></a>
-<a href="https://leafletjs.com/"><img src="./assets/badges/tech/leaflet.svg" alt="Leaflet" height="28" /></a>
-<a href="https://docs.mapbox.com/"><img src="./assets/badges/tech/mapbox.svg" alt="Mapbox" height="28" /></a>
-<a href="https://wiki.openstreetmap.org/"><img src="./assets/badges/tech/openstreetmap.svg" alt="OpenStreetMap" height="28" /></a>
-<a href="https://project-osrm.org/"><img src="./assets/badges/tech/osrm.svg" alt="OSRM Routing" height="28" /></a>
-<a href="https://recharts.org/"><img src="./assets/badges/tech/recharts.svg" alt="Recharts" height="28" /></a>
-<a href="https://matplotlib.org/stable/"><img src="./assets/badges/tech/matplotlib.svg" alt="Matplotlib" height="28" /></a>
-
-**G. Cloud, DevOps &amp; Development Tools**<br/>
-<a href="https://git-scm.com/doc"><img src="./assets/badges/tech/git.svg" alt="Git" height="28" /></a>
-<a href="https://docs.github.com/"><img src="./assets/badges/tech/github.svg" alt="GitHub" height="28" /></a>
-<a href="https://docs.docker.com/"><img src="./assets/badges/tech/docker.svg" alt="Docker" height="28" /></a>
-<a href="https://vercel.com/docs"><img src="./assets/badges/tech/vercel.svg" alt="Vercel" height="28" /></a>
-<a href="https://huggingface.co/docs"><img src="./assets/badges/tech/huggingface.svg" alt="Hugging Face" height="28" /></a>
-<a href="https://docs.jupyter.org/"><img src="./assets/badges/tech/jupyter.svg" alt="Jupyter Notebook" height="28" /></a>
-<a href="https://docs.npmjs.com/"><img src="./assets/badges/tech/npm.svg" alt="npm" height="28" /></a>
-<a href="https://cloud.google.com/docs"><img src="./assets/badges/tech/googlecloud.svg" alt="Google Cloud (service usage &amp; learning exposure)" height="28" /></a><br/>
-<sub><code>Google Cloud</code> reflects GCP storage/OAuth usage in project workflows and Generative AI Academy coursework, distinct from cloud infrastructure administration.</sub>
-
-**H. UI/UX &amp; Design**<br/>
-Design practices: `Human-computer interaction` &middot; `User experience design` &middot; `Responsive interface development` &middot; `Accessibility` &middot; Design tooling: <a href="https://www.canva.com/"><img src="./assets/badges/tech/canva.svg" alt="Canva" height="28" /></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/sections/sec-05-leadership-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/sections/sec-05-leadership-light.svg" />
-  <img src="./assets/components/sections/sec-05-leadership-dark.svg" alt="05 Leadership and Social Impact" width="100%" />
-</picture>
-
-## Leadership & Social Impact
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-leadership-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-leadership-light.svg" /><img src="./assets/components/icons/sec-icon-leadership-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;Leadership & Social Impact
 
 <div align="center">
 <p>
@@ -499,79 +365,65 @@ Design practices: `Human-computer interaction` &middot; `User experience design`
 </p>
 </div>
 
-<p>
-  <img src="./assets/organizations/leadership/google-gemini.svg" alt="Google Gemini Student Ambassador icon" width="20" align="absmiddle" /> <strong>Google Student Ambassador 2026</strong> (<code>May 2026</code>, SFIT) &middot;
-  <img src="./assets/organizations/leadership/nss.webp" alt="National Service Scheme emblem" width="22" align="absmiddle" /> <strong>Head of NSS, SFIT</strong> (<code>March 2025 &ndash; May 2026</code>, Completed, <code>50+ volunteers</code>) &middot;
-  <strong>Samadhan 2026 Director</strong> (<code>January &ndash; April 2026</code>, <code>100+ participants</code>, <code>3 NGO partners</code>) &middot;
-  <strong>Cipher Monks Leader</strong> (<code>June 2025 &ndash; Present</code>)
-</p>
-
 <details>
-<summary>NSS Tenure, Samadhan 2026 NGO Partners &amp; Responsibilities</summary>
+<summary>Leadership Responsibilities &amp; Community Impact</summary>
 
-- **Google Student Ambassador Program (`May 2026`):** Promoting practical Gemini workflows and responsible AI adoption among students *(student ambassador program representation, not Google employment or endorsement)*.
-- **Head of NSS (`March 2025 – May 2026`, Completed):** Led `50+` student volunteers across community drives, faculty coordination, responsibility delegation, and post-event reporting.
-- **Ideathon Director — Samadhan 2026 (`January – April 2026`):** Directed inter-collegiate social-impact ideathon (`100+` participants) partnering with **Ek Saath: The Earth Foundation**, **Blue Ribbon Movement**, and **Mumbai Citizens Forum**.
-- **Team Leader — Cipher Monks (`June 2025 – Present`):** Coordinate planning, task allocation, and delivery across student hackathons and engineering competitions.
+- <img src="./assets/organizations/leadership/google-gemini.svg" alt="Google Gemini Student Ambassador icon" width="18" align="absmiddle" /> **Google Student Ambassador 2026** (`May 2026`, SFIT Mumbai) — Representing SFIT in the student ambassador program to promote practical Gemini workflows and responsible AI adoption *(student ambassador participation, not Google employment or endorsement)*.
+- <img src="./assets/organizations/leadership/nss.webp" alt="National Service Scheme emblem" width="20" align="absmiddle" /> **Head of NSS (National Service Scheme)** (`March 2025 – May 2026`, Completed) — Led `50+` student volunteers across campus social drives, faculty coordination, responsibility delegation, and post-event reporting.
+- <img src="./assets/organizations/leadership/samadhan-2026.svg" alt="Samadhan 2026 icon" width="18" align="absmiddle" /> **Ideathon Director — Samadhan 2026** (`January – April 2026`) — Directed an inter-collegiate social-impact ideathon (`100+` participants) partnering with **Ek Saath: The Earth Foundation**, **Blue Ribbon Movement**, and **Mumbai Citizens Forum**.
+- <img src="./assets/organizations/leadership/cipher-monks.svg" alt="Cipher Monks icon" width="18" align="absmiddle" /> **Team Leader — Cipher Monks** (`June 2025 – Present`) — Coordinate technical planning, task delegation, and delivery across student hackathons and engineering competitions.
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/sections/sec-06-achievements-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/sections/sec-06-achievements-light.svg" />
-  <img src="./assets/components/sections/sec-06-achievements-dark.svg" alt="06 Honors and Credentials" width="100%" />
-</picture>
-
-## Achievements & Credentials
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-achievements-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-achievements-light.svg" /><img src="./assets/components/icons/sec-icon-achievements-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;Achievements & Credentials
 
 <div align="center">
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-01-colloquium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-01-colloquium-light.svg" /><img src="./assets/components/achievements/ach-01-colloquium-dark.svg" alt="Colloquium '25 Runner-Up Second Prize — HeritageGuide" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-01-colloquium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-01-colloquium-light.svg" /><img src="./assets/components/achievements/ach-01-colloquium-dark.svg" alt="Colloquium '25 Runner-Up Second Prize — HeritageGuide, 200+ participants" width="404" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-02-flyrank-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-02-flyrank-light.svg" /><img src="./assets/components/achievements/ach-02-flyrank-dark.svg" alt="FlyRank CEO Recommendation — September 2026" width="404" /></picture>
   <br/>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-03-nss-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-03-nss-light.svg" /><img src="./assets/components/achievements/ach-03-nss-dark.svg" alt="NSS Leadership and Community Service — March 2025 to May 2026" width="404" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-04-chess-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-04-chess-light.svg" /><img src="./assets/components/achievements/ach-04-chess-dark.svg" alt="India College Chess Championship Autumn 2026 — Participation Recognition" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-04-chess-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-04-chess-light.svg" /><img src="./assets/components/achievements/ach-04-chess-dark.svg" alt="India College Chess Championship Autumn 2026 — Division 20 Participation Recognition" width="404" /></picture>
 </p>
 </div>
 
-- **Colloquium '25 — Runner-Up (2nd Prize)** (`April 2025`): *IT for Good Governance* track for [HeritageGuide](https://github.com/KrishMistry18/HeritageGuide) (event scale: `200+` participants).
-- **FlyRank CEO Recommendation** (`September 2026`): Recognizing internship completion, accepted Google Search Ranking &amp; Discoverability capstone, `36` practical assignments, and `6` Anthropic Academy courses.
-- **NSS Leadership &amp; Community Service** (`March 2025 – May 2026`): Completed Head of NSS Unit tenure overseeing social outreach and volunteer execution at SFIT.
-- **India College Chess Championship — Autumn 2026** (Issued `21 November 2026`): Chess.com India Division 20, representing SFIT among `1,500+` players across `165` colleges *(participation recognition)*.
-
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/credentials/cred-01-ai-ml-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/credentials/cred-01-ai-ml-light.svg" /><img src="./assets/components/credentials/cred-01-ai-ml-dark.svg" alt="01 AI and Machine Learning Credentials (4 Grouped)" width="94%" align="absmiddle" /></picture></summary>
+<summary>Verified Recognition Details &amp; Project Links</summary>
 
-<p><img src="./assets/organizations/credentials/anthropic.svg" alt="Anthropic Academy" width="26" align="absmiddle" /> &nbsp;<strong>Anthropic Academy Coursework (6 Courses)</strong> &middot; <code>2026</code> &middot; <em>Verified Coursework Completion</em> &mdash; Confirmed alongside FlyRank ML Internship recommendation.</p>
-<p><img src="./assets/organizations/credentials/google-cloud.svg" alt="Google Cloud" width="26" align="absmiddle" /> &nbsp;<strong>Google Cloud Generative AI Academy APAC</strong> &middot; Google Cloud / Hack2skill &middot; <code>July 2026</code> &middot; <em>Program Learning Credential</em></p>
-<p><img src="./assets/organizations/credentials/devtown.svg" alt="DevTown" width="26" align="absmiddle" /> &nbsp;<strong>Machine Learning Mastery</strong> &middot; DevTown &amp; collaborating chapters &middot; <code>June 2026</code> &middot; <em>Grouped Program Completion &amp; Participation</em></p>
-<p><img src="./assets/organizations/credentials/botcampus-ai.svg" alt="BotCampus AI" width="26" align="absmiddle" /> &nbsp;<strong>AI Agent Builder Workshop</strong> &middot; BotCampus AI &middot; <code>November 2025</code> &middot; <em>Workshop Participation</em></p>
+- <img src="./assets/organizations/credentials/colloquium-25.svg" alt="Colloquium 25 icon" width="18" align="absmiddle" /> **Colloquium '25 — Runner-Up (2nd Prize)** (`April 2025`): *IT for Good Governance* track for [HeritageGuide](https://github.com/KrishMistry18/HeritageGuide) (event scale: `200+` participants).
+- <img src="./assets/organizations/credentials/flyrank-recommendation.svg" alt="FlyRank Recommendation icon" width="18" align="absmiddle" /> **FlyRank CEO Recommendation** (`September 2026`): Recognizing internship completion, accepted Google Search Ranking &amp; Discoverability capstone, `36` practical assignments, and `6` Anthropic Academy courses.
+- <img src="./assets/organizations/credentials/nss-service.svg" alt="NSS Service icon" width="18" align="absmiddle" /> **NSS Leadership &amp; Community Service** (`March 2025 – May 2026`): Completed Head of NSS Unit tenure overseeing campus outreach at SFIT.
+- <img src="./assets/organizations/credentials/chesscom.svg" alt="Chess.com India icon" width="18" align="absmiddle" /> **India College Chess Championship — Autumn 2026** (Issued `21 November 2026`): Chess.com India Division 20, representing SFIT among `1,500+` players across `165` colleges *(verified participation recognition)*.
 
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/credentials/cred-02-data-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/credentials/cred-02-data-light.svg" /><img src="./assets/components/credentials/cred-02-data-dark.svg" alt="02 Data Science and Analytics Credentials (2 Grouped)" width="94%" align="absmiddle" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/cat-icon-ai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/cat-icon-ai-light.svg" /><img src="./assets/components/icons/cat-icon-ai-dark.svg" alt="" width="18" align="absmiddle" /></picture>&nbsp;<strong>Artificial Intelligence &amp; Machine Learning</strong> &middot; 4 credentials</summary>
 
-<p><img src="./assets/organizations/credentials/forage.svg" alt="Forage" width="26" align="absmiddle" /> &nbsp;<strong>Data Labeling Job Simulation</strong> &middot; Forage &middot; <code>16 June 2026</code> &middot; <em>Non-Employment Job Simulation</em> &mdash; Batch data labeling, PII awareness, review, quality control, and iteration.</p>
-<p><img src="./assets/organizations/credentials/novitech.svg" alt="NoviTech R&amp;D" width="26" align="absmiddle" /> &nbsp;<strong>Data Analytics Bootcamp (3 Hours)</strong> &middot; NoviTech R&amp;D Private Limited &middot; <code>7 June 2026</code> &middot; <em>Certificate of Completion</em></p>
+<p><img src="./assets/organizations/credentials/anthropic.svg" alt="Anthropic Academy" width="24" align="absmiddle" /> &nbsp;<strong>Anthropic Academy Coursework (6 Courses)</strong> &middot; <code>2026</code> &middot; <em>Verified Coursework Completion</em> &mdash; Confirmed alongside FlyRank ML Internship recommendation.</p>
+<p><img src="./assets/organizations/credentials/google-cloud.svg" alt="Google Cloud" width="24" align="absmiddle" /> &nbsp;<strong>Google Cloud Generative AI Academy APAC</strong> &middot; Google Cloud / Hack2skill &middot; <code>July 2026</code> &middot; <em>Program Learning Credential</em></p>
+<p><img src="./assets/organizations/credentials/devtown.svg" alt="DevTown" width="24" align="absmiddle" /> &nbsp;<strong>Machine Learning Mastery</strong> &middot; DevTown &amp; collaborating chapters &middot; <code>June 2026</code> &middot; <em>Grouped Program Completion &amp; Participation</em></p>
+<p><img src="./assets/organizations/credentials/botcampus-ai.svg" alt="BotCampus AI" width="24" align="absmiddle" /> &nbsp;<strong>AI Agent Builder Workshop</strong> &middot; BotCampus AI &middot; <code>November 2025</code> &middot; <em>Workshop Participation</em></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/credentials/cred-03-se-db-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/credentials/cred-03-se-db-light.svg" /><img src="./assets/components/credentials/cred-03-se-db-dark.svg" alt="03 Software Engineering and Databases Credentials (2 Grouped)" width="94%" align="absmiddle" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/cat-icon-data-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/cat-icon-data-light.svg" /><img src="./assets/components/icons/cat-icon-data-dark.svg" alt="" width="18" align="absmiddle" /></picture>&nbsp;<strong>Data Science &amp; Analytics</strong> &middot; 2 credentials</summary>
 
-<p><img src="./assets/organizations/credentials/devtown.svg" alt="DevTown" width="26" align="absmiddle" /> &nbsp;<strong>Web Auth Intensive: Basic to Advanced Security</strong> &middot; DevTown &amp; collaborating chapters &middot; <code>October 2025</code> &middot; <em>Workshop Participation</em></p>
-<p><img src="./assets/organizations/credentials/devtown.svg" alt="DevTown" width="26" align="absmiddle" /> &nbsp;<strong>NoSQL Ninjas: MongoDB Edition</strong> &middot; DevTown &amp; collaborating chapters &middot; <code>September 2025</code> &middot; <em>Workshop Completion &amp; Participation</em></p>
+<p><img src="./assets/organizations/credentials/forage.svg" alt="Forage" width="24" align="absmiddle" /> &nbsp;<strong>Data Labeling Job Simulation</strong> &middot; Forage &middot; <code>16 June 2026</code> &middot; <em>Non-Employment Job Simulation</em> &mdash; Batch data labeling, PII awareness, review, quality control, and iteration.</p>
+<p><img src="./assets/organizations/credentials/novitech.svg" alt="NoviTech R&amp;D" width="24" align="absmiddle" /> &nbsp;<strong>Data Analytics Bootcamp (3 Hours)</strong> &middot; NoviTech R&amp;D Private Limited &middot; <code>7 June 2026</code> &middot; <em>Certificate of Completion</em></p>
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/sections/sec-07-activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/sections/sec-07-activity-light.svg" />
-  <img src="./assets/components/sections/sec-07-activity-dark.svg" alt="07 GitHub Analytics" width="100%" />
-</picture>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/cat-icon-db-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/cat-icon-db-light.svg" /><img src="./assets/components/icons/cat-icon-db-dark.svg" alt="" width="18" align="absmiddle" /></picture>&nbsp;<strong>Software Engineering &amp; Databases</strong> &middot; 2 credentials</summary>
 
-## GitHub Activity
+<p><img src="./assets/organizations/credentials/devtown.svg" alt="DevTown" width="24" align="absmiddle" /> &nbsp;<strong>Web Auth Intensive: Basic to Advanced Security</strong> &middot; DevTown &amp; collaborating chapters &middot; <code>October 2025</code> &middot; <em>Workshop Participation</em></p>
+<p><img src="./assets/organizations/credentials/devtown.svg" alt="DevTown" width="24" align="absmiddle" /> &nbsp;<strong>NoSQL Ninjas: MongoDB Edition</strong> &middot; DevTown &amp; collaborating chapters &middot; <code>September 2025</code> &middot; <em>Workshop Completion &amp; Participation</em></p>
+
+</details>
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-activity-light.svg" /><img src="./assets/components/icons/sec-icon-activity-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;GitHub Activity
 
 <div align="center">
 
@@ -634,13 +486,7 @@ Design practices: `Human-computer interaction` &middot; `User experience design`
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/components/sections/sec-08-contact-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/components/sections/sec-08-contact-light.svg" />
-  <img src="./assets/components/sections/sec-08-contact-dark.svg" alt="08 Connect" width="100%" />
-</picture>
-
-## Connect
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-connect-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-connect-light.svg" /><img src="./assets/components/icons/sec-icon-connect-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;Connect
 
 <div align="center">
 
