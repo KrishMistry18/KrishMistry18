@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">Krish Mistry — AI/ML Developer &amp; Full-Stack Engineer</title>
-  <desc id="hero-desc">Futuristic Neural Telemetry engineering banner for Krish Mistry: AI/ML Developer &amp; Full-Stack Engineer focused on AI Infrastructure &amp; Intelligent Systems, B.E. Information Technology 2027.</desc>
+  <title id="hero-title">Krish Mistry — Full-Stack Developer | AI/ML Engineer</title>
+  <desc id="hero-desc">Futuristic Neural Telemetry engineering banner for Krish Mistry: Full-Stack Developer | AI/ML Engineer focused on AI Infrastructure &amp; Intelligent Systems, B.E. Information Technology 2027.</desc>
 
   <style>
     @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
@@ -82,7 +82,7 @@
 
     <!-- Headline & Engineering Focus -->
     <text x="56" y="192" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#58A6FF" letter-spacing="0.3">
-      AI/ML Developer &amp; Full-Stack Engineer
+      Full-Stack Developer | AI/ML Engineer
     </text>
     <text x="56" y="220" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13.5" font-weight="500" fill="#8B949E" letter-spacing="0.4">
       AI Infrastructure &amp; Intelligent Systems  ·  Technology for Social Impact
@@ -156,7 +156,7 @@
       <!-- Minimal Monospace Telemetry Readouts (structural labels, zero fake metrics) -->
       <text x="1068" y="108" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" fill="#8B949E">INFERENCE</text>
       <text x="1058" y="250" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" fill="#8B949E">ORCHESTRATION</text>
-      <text x="735" y="84" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" fill="#8B949E">VISION // NLP</text>
+      <text x="735" y="84" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" fill="#8B949E">AI/ML // SYSTEMS</text>
       <text x="745" y="274" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" fill="#8B949E">FULL-STACK</text>
     </g>
 
