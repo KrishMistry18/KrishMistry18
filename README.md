@@ -18,7 +18,7 @@
     srcset="./assets/banners/hero-v2-light.svg"
   />
   <img
-    alt="Krish Mistry — AI/ML Developer &amp; Full-Stack Engineer | AI Infrastructure &amp; Intelligent Systems"
+    alt="Krish Mistry — Full-Stack Developer | AI/ML Engineer | B.E. Information Technology (2023–2027)"
     src="./assets/banners/hero-v2-static-dark.svg"
     width="100%"
   />
@@ -26,7 +26,9 @@
 
 <p>
   <a href="https://portfolio-eta-pied-17.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-007A99?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/KrishMistry18"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <a href="https://linkedin.com/in/krishmistry18"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/KrishMistry18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:mistrykrish2005@gmail.com"><img src="https://img.shields.io/badge/Email-1F2328?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   <a href="https://instagram.com/krish_mistry_007"><img src="https://img.shields.io/badge/Instagram-30363D?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
   <a href="https://discord.gg/A3B2H2dX"><img src="https://img.shields.io/badge/Discord-30363D?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
@@ -54,7 +56,7 @@
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-about-light.svg" /><img src="./assets/components/icons/sec-icon-about-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;About
 
-I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Information Technology** at **St. Francis Institute of Technology, Mumbai** (`2023–2027`). My engineering work spans applied machine learning, computer vision, multi-agent systems, full-stack web platforms, and mobile apps—alongside active exploration in AI infrastructure, inference orchestration, and responsible AI. Outside software development, I have contributed to campus initiatives and community service through the **National Service Scheme** and the **Google Student Ambassador** program.
+**Full-Stack Developer | AI/ML Engineer** — Final-year undergraduate pursuing a **Bachelor of Engineering in Information Technology** at **St. Francis Institute of Technology, Mumbai** (`2023–2027` · **CGPA:** `9.2/10`). I have completed **three internships** (with **AI Fluency** completed as a separate training program) and documented `21` showcased repositories in this directory alongside `11` completed core portfolio projects. Outside engineering, I have contributed to campus initiatives and community service through the **National Service Scheme** (`March 2025 – May 2026`) and the **Google Student Ambassador** program (`May – December 2026`).
 
 <div align="center">
 <p>
@@ -66,51 +68,57 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 </p>
 </div>
 
+<p><strong>Current Engineering Focus &mdash; Symphonix</strong> &middot; <code>In Development</code> &middot; <code>Started August 2026</code> &middot; <code>Private Repository</code><br/>
+Single-GPU AI inference orchestration and governance platform. <strong>Implemented prototype components:</strong> request scheduling, VRAM admission control, role-based access control, PII redaction, prompt-injection checks, Open Policy Agent (OPA) policy enforcement, SHA-256 hash-chained audit logging, operations dashboard, and simulation-based benchmarking. <strong>Ongoing work:</strong> physical GPU integration and end-to-end validation <em>(active single-GPU prototype in simulation stage)</em>.<br/>
+<strong>Stack:</strong> <code>Python</code> &middot; <code>FastAPI</code> &middot; <code>React</code> &middot; <code>TypeScript</code> &middot; <code>Redis</code> &middot; <code>PostgreSQL</code> &middot; <code>OPA</code> &middot; <code>NVML</code></p>
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-projects-light.svg" /><img src="./assets/components/icons/sec-icon-projects-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;Featured Projects
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<a href="https://impact-globe.vercel.app"><img src="./assets/projects/impactglobe/cover.webp" alt="ImpactGlobe interactive 3D Earth globe with Gemini news intelligence panel and live ticker" width="378" /></a>
+<a href="https://impact-globe.vercel.app/"><img src="./assets/projects/impactglobe/cover.webp" alt="ImpactGlobe interactive 3D Earth globe with Gemini news intelligence panel and live ticker" width="378" /></a>
 <h3>ImpactGlobe</h3>
-<p>Interactive 3D globe and 2D intelligence workspace tracking geopolitical developments, financial market sentiment, and environmental overlays in real time.</p>
+<p>Interactive 3D globe and 2D geospatial dashboard (with automatic 2D fallback when WebGL is unavailable) featuring 24-hour event replay, Firestore real-time synchronization, 23 RSS feeds, Gemini/Groq summaries, 7 environmental overlays, and Twelve Data Forex context.</p>
 <p>
   <a href="https://nextjs.org/docs"><img src="./assets/icons/technologies/nextjs.svg" alt="Next.js" width="24" /></a>
   <a href="https://www.typescriptlang.org/docs/"><img src="./assets/icons/technologies/typescript.svg" alt="TypeScript" width="24" /></a>
+  <a href="https://react.dev/"><img src="./assets/icons/technologies/react.svg" alt="React" width="24" /></a>
   <a href="https://threejs.org/docs/"><img src="./assets/icons/technologies/threejs.svg" alt="Three.js" width="24" /></a>
   <a href="https://leafletjs.com/"><img src="./assets/icons/technologies/leaflet.svg" alt="Leaflet" width="24" /></a>
-  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Firestore" width="24" /></a>
+  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase" width="24" /></a>
   <a href="https://ai.google.dev/"><img src="./assets/icons/technologies/gemini.svg" alt="Google Gemini" width="24" /></a>
+  <a href="https://console.groq.com/docs"><img src="./assets/icons/technologies/groq.svg" alt="Groq" width="24" /></a>
 </p>
-<p><strong>Links:</strong> <a href="https://impact-globe.vercel.app">Live Demo</a> &middot; <a href="https://github.com/KrishMistry18/ImpactGlobe">Source Code</a></p>
+<p><strong>Links:</strong> <a href="https://impact-globe.vercel.app/">Live Demo</a> &middot; <a href="https://github.com/KrishMistry18/ImpactGlobe">Source Code</a></p>
 <details>
 <summary>Technical Highlights &amp; Secondary Gallery</summary>
 <ul>
-  <li>Dual-mode Three.js 3D globe and switchable Leaflet map supporting multi-facet filtering and event replay.</li>
-  <li>Scheduled RSS ingestion paired with Google Gemini news summarization, forex impact scoring, and Twelve Data sparklines.</li>
-  <li>Real-time Firebase Firestore listeners alongside seven environmental overlays (wind, temperature, AQI, SST, USGS earthquakes, NASA EONET).</li>
+  <li>Dual-mode Three.js 3D globe and Leaflet 2D geospatial dashboard (automatic 2D fallback when WebGL is unavailable) with 24-hour event replay and Firestore real-time synchronization.</li>
+  <li>Supports 23 public RSS feeds with Gemini/Groq-generated intelligence summaries and seven environmental data overlays.</li>
+  <li>Displays Twelve Data Forex information; AI-generated currency impact estimates are explicitly indicative and unverified.</li>
 </ul>
 <p><strong>Markets Panel</strong><br/><img src="./assets/projects/impactglobe/screenshot-01.webp" alt="ImpactGlobe Markets Forex Sparklines" width="100%" /></p>
 <p><strong>USGS Seismic Overlay</strong><br/><img src="./assets/projects/impactglobe/screenshot-02.webp" alt="ImpactGlobe USGS Earthquakes 3D Overlay" width="100%" /></p>
 </details>
 </td>
 <td width="50%" valign="top">
-<a href="https://hemisphere-dev.vercel.app"><img src="./assets/projects/hemisphere/cover.webp" alt="HemiSphere Flutter web community map showing locality search and location-based incident markers" width="378" /></a>
+<a href="https://hemisphere-dev.vercel.app/"><img src="./assets/projects/hemisphere/cover.webp" alt="HemiSphere Flutter web community map showing locality search and location-based incident markers" width="378" /></a>
 <h3>HemiSphere <em>(Flutter Web Preview)</em></h3>
-<p>Smart community platform combining location-tagged incident reporting, interactive neighborhood maps, community messaging, and an on-device mobile AI architecture. <em>Cover shows Flutter web preview; native TFLite &amp; SOS target Android.</em></p>
+<p>Flutter-based neighborhood community and sustainability platform built with Firebase Firestore and OpenStreetMap community mapping for sharing, incident reporting, and emissions tracking. <em>Native Android features (TensorFlow Lite/MobileNetV3 &amp; SOS) are distinct from this deployed Flutter web preview; AI vehicle lookup is temporarily unavailable.</em></p>
 <p>
   <a href="https://docs.flutter.dev/"><img src="./assets/icons/technologies/flutter.svg" alt="Flutter" width="24" /></a>
   <a href="https://dart.dev/guides"><img src="./assets/icons/technologies/dart.svg" alt="Dart" width="24" /></a>
-  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase" width="24" /></a>
+  <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Firestore" width="24" /></a>
   <a href="https://ai.google.dev/edge/litert"><img src="./assets/icons/technologies/tflite.svg" alt="TensorFlow Lite" width="24" /></a>
-  <a href="https://docs.mapbox.com/"><img src="./assets/icons/technologies/mapbox.svg" alt="Mapbox" width="24" /></a>
+  <a href="https://www.openstreetmap.org/"><img src="./assets/icons/technologies/openstreetmap.svg" alt="OpenStreetMap" width="24" /></a>
 </p>
-<p><strong>Links:</strong> <a href="https://hemisphere-dev.vercel.app">Web Preview</a> &middot; <a href="https://github.com/KrishMistry18/Hemisphere">Source Code</a></p>
+<p><strong>Links:</strong> <a href="https://hemisphere-dev.vercel.app/">Web Preview</a> &middot; <a href="https://github.com/KrishMistry18/Hemisphere">Source Code</a></p>
 <details>
 <summary>Technical Highlights &amp; Auth Capture</summary>
 <ul>
-  <li>Mobile architecture integrates on-device <code>tflite_flutter</code> (MobileNetV3 CNN) for incident/waste classification and neural emissions estimation.</li>
-  <li>Interactive <code>flutter_map</code> + Mapbox views, neighborhood markers, SOS trigger design, and Cloud Firestore community feed &amp; messaging.</li>
+  <li>Native Android application includes TensorFlow Lite/MobileNetV3 inference and SOS capabilities; those native device features are separate from the deployed Flutter web preview.</li>
+  <li>Uses Firebase Firestore and OpenStreetMap community mapping for neighborhood sharing, reporting, and emissions tracking; AI vehicle lookup is temporarily unavailable.</li>
 </ul>
 <p><img src="./assets/projects/hemisphere/screenshot-01.webp" alt="HemiSphere Flutter Web Sign-In Screen" width="220" /></p>
 </details>
@@ -192,22 +200,22 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 </details>
 </td>
 <td width="50%" valign="top">
-<a href="https://heritage-guide.vercel.app/"><img src="./assets/projects/heritageguide/cover.webp" alt="HeritageGuide interactive Leaflet and OpenStreetMap city discovery map with POI markers and directions" width="378" /></a>
-<h3>HeritageGuide</h3>
-<p>City discovery and travel platform integrating OpenStreetMap views, multi-mode OSRM routing, itinerary planning, slot reservations, and the keyword-driven <strong>Roamly</strong> assistant. <strong>Colloquium '25 Runner-Up (2nd Prize)</strong>, <em>IT for Good Governance</em>.</p>
+<a href="https://heritage-guide.vercel.app/"><img src="./assets/projects/heritageguide/cover.webp" alt="HeritageGuide (HistoryGate) interactive Leaflet and OpenStreetMap city discovery map with POI markers and directions" width="378" /></a>
+<h3>HeritageGuide <em>(HistoryGate)</em></h3>
+<p>City discovery platform built with Django, Firebase Firestore, and Leaflet/OpenStreetMap, featuring OSRM driving directions, optional Google Maps multi-mode routing, the rule-based <strong>Pathfindr</strong> planner, the keyword-based <strong>Roamly</strong> assistant, and attraction slot booking. <strong>Second Prize, Colloquium 2025</strong> &mdash; <em>IT for Good Governance</em>.</p>
 <p>
   <a href="https://docs.djangoproject.com/"><img src="./assets/icons/technologies/django.svg" alt="Django" width="24" /></a>
   <a href="https://docs.python.org/3/"><img src="./assets/icons/technologies/python.svg" alt="Python" width="24" /></a>
   <a href="https://firebase.google.com/docs"><img src="./assets/icons/technologies/firebase.svg" alt="Firebase Firestore" width="24" /></a>
   <a href="https://leafletjs.com/"><img src="./assets/icons/technologies/leaflet.svg" alt="Leaflet" width="24" /></a>
-  <a href="https://project-osrm.org/"><img src="./assets/icons/technologies/osrm.svg" alt="OSRM Routing" width="24" /></a>
+  <a href="https://project-osrm.org/"><img src="./assets/icons/technologies/osrm.svg" alt="OSRM Driving Directions" width="24" /></a>
 </p>
 <p><strong>Links:</strong> <a href="https://heritage-guide.vercel.app/">Live Demo</a> &middot; <a href="https://github.com/KrishMistry18/HeritageGuide">Source Code</a></p>
 <details>
 <summary>Technical Highlights &amp; Secondary Gallery</summary>
 <ul>
-  <li>Keyless default Leaflet + OpenStreetMap rendering with driving, walking, cycling, and transit directions powered by OSRM.</li>
-  <li>Multi-day <strong>Pathfindr</strong> planner, Firestore-backed slot booking, and the keyword-driven <strong>Roamly</strong> assistant querying POI collections.</li>
+  <li>Leaflet + OpenStreetMap discovery map backed by Django and Firebase Firestore, providing OSRM driving directions alongside optional Google Maps multi-mode routing.</li>
+  <li>Includes the rule-based <strong>Pathfindr</strong> itinerary planner, the keyword-based <strong>Roamly</strong> travel assistant, and attraction slot booking.</li>
 </ul>
 <p><strong>Pathfindr Planner</strong><br/><img src="./assets/projects/heritageguide/screenshot-01.webp" alt="HeritageGuide Pathfindr Multi-City Itinerary Builder" width="100%" /></p>
 <p><strong>Roamly Assistant</strong><br/><img src="./assets/projects/heritageguide/screenshot-02.webp" alt="HeritageGuide Roamly Travel Assistant" width="100%" /></p>
@@ -263,23 +271,23 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 
 <p>
   <img src="./assets/organizations/experience/orelse.webp" alt="ORELSE logo" width="28" align="absmiddle" /> &nbsp;<strong>OVA &times; ORELSE &mdash; AI/ML Developer Intern</strong><br/>
-  <code>20 July 2026 &ndash; 19 October 2026</code> &middot; Three-month internship (Completed)<br/>
-  Contributed to AI/ML and natural language processing workflows covering data preprocessing, structured analysis, model evaluation, experimentation, and technical documentation.
+  <code>July 20 &ndash; October 19, 2026</code> &middot; Completed three-month internship<br/>
+  Worked on industrial carbon-emissions estimation and environmental compliance applications using AI/ML, supporting structured analysis, model evaluation, experimentation, and technical documentation.
 </p>
 
 <details>
-<summary>Verified Technical Contributions &mdash; OVA &times; ORELSE</summary>
+<summary>Verified Contributions &mdash; OVA &times; ORELSE</summary>
 
-- Executed applied AI/ML and natural language processing workflows across data preprocessing, exploratory analysis, model evaluation, controlled experimentation, and technical documentation.
+- Applied AI/ML workflows for industrial carbon-emissions estimation and environmental compliance across model evaluation, experimentation, structured analysis, and technical documentation *(client-confidential engineering details omitted)*.
 
 </details>
 
 ---
 
 <p>
-  <img src="./assets/organizations/experience/flyrank.webp" alt="FlyRank AI logo" width="38" align="absmiddle" /> &nbsp;<strong>FlyRank AI &mdash; Machine Learning Engineering Intern</strong><br/>
-  <code>ML Track: 1 July &ndash; 3 September 2026</code> &middot; <code>AI Fluency Track: 1 July &ndash; 13 September 2026</code> &middot; Both tracks completed<br/>
-  Completed 36 applied assignments, 183+ project hours, and six Anthropic Academy courses alongside an accepted Google Search Ranking &amp; Discoverability Capstone and CEO recommendation.
+  <img src="./assets/organizations/experience/flyrank.webp" alt="FlyRank AI logo" width="38" align="absmiddle" /> &nbsp;<strong>FlyRank AI</strong><br/>
+  <code>Machine Learning Intern: July 1 &ndash; September 3, 2026</code> &middot; <code>AI Fluency Program: July 1 &ndash; September 13, 2026</code> &middot; Distinct completed tracks<br/>
+  Completed 36 assignments and 183+ hours of documented work, earned acceptance for the Google Search Ranking &amp; Discoverability Capstone, completed six Anthropic Academy courses, and received a CEO recommendation.
 </p>
 
 <div align="center">
@@ -293,8 +301,8 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 <details>
 <summary>Track Breakdown &amp; Public Work Repository &mdash; FlyRank AI</summary>
 
-- **Machine Learning Internship Track (`1 July – 3 September 2026`, Completed):** Practical ML assignments and accepted Google Search Ranking &amp; Discoverability Capstone.
-- **AI Fluency Track (`1 July – 13 September 2026`, Completed):** Separate fluency track spanning six Anthropic Academy courses and automation workflows.
+- **Machine Learning Intern (`July 1 – September 3, 2026`, Completed):** Completed 36 applied ML assignments, 183+ hours of documented work, accepted Google Search Ranking &amp; Discoverability Capstone, and received a CEO recommendation.
+- **AI Fluency Program (`July 1 – September 13, 2026`, Completed — standalone training program):** Completed six Anthropic Academy courses and automation workflows.
 - **Public Work Repository:** [KrishMistry18/Flyrank-ML](https://github.com/KrishMistry18/Flyrank-ML) — Documents machine learning exercises, AI fluency workflows, Model Context Protocol integrations, portfolio automation assistants, and **Ask Krish AI** *(kept distinct from the accepted capstone)*.
 
 </details>
@@ -303,8 +311,8 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 
 <p>
   <img src="./assets/organizations/experience/inamigos.webp" alt="InAmigos Foundation logo" width="28" align="absmiddle" /> &nbsp;<strong>InAmigos Foundation &mdash; Web Development Intern</strong><br/>
-  <code>3 June 2026 &ndash; 18 June 2026</code> &middot; Completed<br/>
-  Contributed to web development activities supporting digital platforms and community-focused social-impact initiatives.
+  <code>June 3 &ndash; June 18, 2026</code> &middot; Completed<br/>
+  Contributed to AI-integrated web development using Next.js, React, and Node.js supporting digital platforms and community-focused social-impact initiatives.
 </p>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/icons/sec-icon-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/icons/sec-icon-skills-light.svg" /><img src="./assets/components/icons/sec-icon-skills-dark.svg" alt="" width="22" align="absmiddle" /></picture>&nbsp;Technical Arsenal
@@ -357,7 +365,7 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 
 <div align="center">
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/leadership/lead-01-gsa-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/leadership/lead-01-gsa-light.svg" /><img src="./assets/components/leadership/lead-01-gsa-dark.svg" alt="Google Student Ambassador 2026 — May 2026, SFIT Mumbai" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/leadership/lead-01-gsa-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/leadership/lead-01-gsa-light.svg" /><img src="./assets/components/leadership/lead-01-gsa-dark.svg" alt="Google Student Ambassador — May to December 2026, Completed, SFIT Mumbai" width="404" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/leadership/lead-02-nss-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/leadership/lead-02-nss-light.svg" /><img src="./assets/components/leadership/lead-02-nss-dark.svg" alt="Head of NSS (National Service Scheme) — March 2025 to May 2026, 50+ Volunteers" width="404" /></picture>
   <br/>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/leadership/lead-03-samadhan-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/leadership/lead-03-samadhan-light.svg" /><img src="./assets/components/leadership/lead-03-samadhan-dark.svg" alt="Ideathon Director Samadhan 2026 — 100+ Participants and 3 NGO Partners" width="404" /></picture>
@@ -368,9 +376,9 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 <details>
 <summary>Leadership Responsibilities &amp; Community Impact</summary>
 
-- <img src="./assets/organizations/leadership/google-gemini.svg" alt="Google Gemini Student Ambassador icon" width="18" align="absmiddle" /> **Google Student Ambassador 2026** (`May 2026`, SFIT Mumbai) — Representing SFIT in the student ambassador program to promote practical Gemini workflows and responsible AI adoption *(student ambassador participation, not Google employment or endorsement)*.
-- <img src="./assets/organizations/leadership/nss.webp" alt="National Service Scheme emblem" width="20" align="absmiddle" /> **Head of NSS (National Service Scheme)** (`March 2025 – May 2026`, Completed) — Led `50+` student volunteers across campus social drives, faculty coordination, responsibility delegation, and post-event reporting.
-- <img src="./assets/organizations/leadership/samadhan-2026.svg" alt="Samadhan 2026 icon" width="18" align="absmiddle" /> **Ideathon Director — Samadhan 2026** (`January – April 2026`) — Directed an inter-collegiate social-impact ideathon (`100+` participants) partnering with **Ek Saath: The Earth Foundation**, **Blue Ribbon Movement**, and **Mumbai Citizens Forum**.
+- <img src="./assets/organizations/leadership/google-gemini.svg" alt="Google Gemini Student Ambassador icon" width="18" align="absmiddle" /> **Google Student Ambassador** (`May – December 2026`, Completed, SFIT Mumbai) — Represented SFIT in the Google Gemini student ambassador program, promoting practical Gemini workflows and responsible AI adoption.
+- <img src="./assets/organizations/leadership/nss.webp" alt="National Service Scheme emblem" width="20" align="absmiddle" /> **NSS Head (National Service Scheme)** (`March 2025 – May 2026`, Completed) — Led `50+` student volunteers across campus social drives, faculty coordination, responsibility delegation, and post-event reporting.
+- <img src="./assets/organizations/leadership/samadhan-2026.svg" alt="Samadhan 2026 icon" width="18" align="absmiddle" /> **Ideathon Director — SAMADHAN 2026** (`January – April 2026`) — Directed an inter-collegiate social-impact ideathon (`100+` participants) partnering with three NGOs (**Ek Saath: The Earth Foundation**, **Blue Ribbon Movement**, and **Mumbai Citizens Forum**).
 - <img src="./assets/organizations/leadership/cipher-monks.svg" alt="Cipher Monks icon" width="18" align="absmiddle" /> **Team Leader — Cipher Monks** (`June 2025 – Present`) — Coordinate technical planning, task delegation, and delivery across student hackathons and engineering competitions.
 
 </details>
@@ -379,21 +387,21 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 
 <div align="center">
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-01-colloquium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-01-colloquium-light.svg" /><img src="./assets/components/achievements/ach-01-colloquium-dark.svg" alt="Colloquium '25 Runner-Up Second Prize — HeritageGuide, 200+ participants" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-01-colloquium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-01-colloquium-light.svg" /><img src="./assets/components/achievements/ach-01-colloquium-dark.svg" alt="Colloquium 2025 — Second Prize — IT for Good Governance, HeritageGuide" width="404" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-02-flyrank-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-02-flyrank-light.svg" /><img src="./assets/components/achievements/ach-02-flyrank-dark.svg" alt="FlyRank CEO Recommendation — September 2026" width="404" /></picture>
   <br/>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-03-nss-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-03-nss-light.svg" /><img src="./assets/components/achievements/ach-03-nss-dark.svg" alt="NSS Leadership and Community Service — March 2025 to May 2026" width="404" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-04-chess-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-04-chess-light.svg" /><img src="./assets/components/achievements/ach-04-chess-dark.svg" alt="India College Chess Championship Autumn 2026 — Division 20 Participation Recognition" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/components/achievements/ach-04-chess-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/components/achievements/ach-04-chess-light.svg" /><img src="./assets/components/achievements/ach-04-chess-dark.svg" alt="India College Chess Championship Autumn 2026 — Division 20 Verified Participation Credential" width="404" /></picture>
 </p>
 </div>
 
 <details>
 <summary>Verified Recognition Details &amp; Project Links</summary>
 
-- <img src="./assets/organizations/credentials/colloquium-25.svg" alt="Colloquium 25 icon" width="18" align="absmiddle" /> **Colloquium '25 — Runner-Up (2nd Prize)** (`April 2025`): *IT for Good Governance* track for [HeritageGuide](https://github.com/KrishMistry18/HeritageGuide) (event scale: `200+` participants).
-- <img src="./assets/organizations/credentials/flyrank-recommendation.svg" alt="FlyRank Recommendation icon" width="18" align="absmiddle" /> **FlyRank CEO Recommendation** (`September 2026`): Recognizing internship completion, accepted Google Search Ranking &amp; Discoverability capstone, `36` practical assignments, and `6` Anthropic Academy courses.
-- <img src="./assets/organizations/credentials/nss-service.svg" alt="NSS Service icon" width="18" align="absmiddle" /> **NSS Leadership &amp; Community Service** (`March 2025 – May 2026`): Completed Head of NSS Unit tenure overseeing campus outreach at SFIT.
-- <img src="./assets/organizations/credentials/chesscom.svg" alt="Chess.com India icon" width="18" align="absmiddle" /> **India College Chess Championship — Autumn 2026** (Issued `21 November 2026`): Chess.com India Division 20, representing SFIT among `1,500+` players across `165` colleges *(verified participation recognition)*.
+- <img src="./assets/organizations/credentials/colloquium-25.svg" alt="Colloquium 25 icon" width="18" align="absmiddle" /> **Colloquium 2025 — Second Prize** (`April 2025`): *IT for Good Governance* track for [HeritageGuide](https://github.com/KrishMistry18/HeritageGuide).
+- <img src="./assets/organizations/credentials/flyrank-recommendation.svg" alt="FlyRank Recommendation icon" width="18" align="absmiddle" /> **FlyRank CEO Recommendation** (`September 2026`): Recognizing internship completion and accepted Google Search Ranking &amp; Discoverability capstone.
+- <img src="./assets/organizations/credentials/nss-service.svg" alt="NSS Service icon" width="18" align="absmiddle" /> **NSS Leadership &amp; Community Service** (`March 2025 – May 2026`): Completed NSS Head tenure overseeing campus outreach at SFIT.
+- <img src="./assets/organizations/credentials/chesscom.svg" alt="Chess.com India icon" width="18" align="absmiddle" /> **India College Chess Championship — Autumn 2026** (Issued `21 November 2026`): Chess.com India Division 20, representing SFIT *(verified participation credential)*.
 
 </details>
 
@@ -494,7 +502,9 @@ I'm a final-year undergraduate pursuing a **Bachelor of Engineering in Informati
 
 <p>
   <a href="https://portfolio-eta-pied-17.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-007A99?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/KrishMistry18"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <a href="https://linkedin.com/in/krishmistry18"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/KrishMistry18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:mistrykrish2005@gmail.com"><img src="https://img.shields.io/badge/Email-1F2328?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   <a href="https://instagram.com/krish_mistry_007"><img src="https://img.shields.io/badge/Instagram-30363D?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
   <a href="https://discord.gg/A3B2H2dX"><img src="https://img.shields.io/badge/Discord-30363D?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
